@@ -3,7 +3,7 @@
 **Review date:** 20 December 2026  
 **Repository:** `gkbusiness/F2`  
 **Review branch:** `phase0-documentation-alignment`  
-**Status:** Consolidated documentation baseline; formal Phase 0 closeout remains OPEN.  
+**Status:** Phase 0 CLOSED for planning/documentation baseline with accepted carry-forward gates; Phase 1 In Development.  
 **Authority:** Current unified BusinessOS master prompt and DEC-001–DEC-024.
 
 ## 1. Executive result
@@ -90,3 +90,11 @@ GitHub Pages production use is blocked by its published restrictions for free ho
 - **Phase 1:** not started; requires a separate explicit authorization after Phase 0 closeout.
 
 No feature is claimed Functional, Tested, Approved or Released merely because its design document exists.
+
+## 7. Final closeout update — 20 December 2026
+
+The Owner instructed final Phase 0 closeout and Phase 1 start. Phase 0 is therefore closed for the planning/documentation baseline, with all unavailable external, specialist and implementation evidence explicitly carried forward as mandatory gates. This is not a claim of 100% production readiness.
+
+The first Phase 1 foundation is now committed on the separate `phase1-foundation` branch. It contains root-level Vite/React/TypeScript configuration, a bilingual public landing page, responsive navigation and accessibility foundations. npm install, typecheck, build and browser tests are still pending.
+
+See `PHASE0_FINAL_CLOSEOUT_DECISION.md` and `PHASE1_FOUNDATION_IMPLEMENTATION_PLAN.md`.
