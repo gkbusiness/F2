@@ -1,43 +1,48 @@
 # BusinessOS — Phase 0 Database & Authorization Deep Audit
 
-**Version:** 1.0  
+**Version:** 1.1  
 **Date:** 20 December 2026  
 **Repository:** `gkbusiness/F2`  
 **Branch:** `phase0-documentation-alignment`  
-**Mode:** Read-only design audit; supporting planning documents added separately.  
+**Mode:** Read-only design audit with supporting planning documents.  
 **Status:** Phase 0 remains OPEN.
 
 ## Reviewed evidence
 
-- `BUSINESSOS_DATABASE_ERD.md` v1.0
-- `BUSINESSOS_DATABASE_SCHEMA_DICTIONARY.md` v1.0 — 49 named tables
+- `BUSINESSOS_DATABASE_ERD.md`
+- `BUSINESSOS_DATABASE_SCHEMA_DICTIONARY.md` — 49 named tables
 - `BUSINESSOS_PERMISSION_MATRIX.md`
 - `BUSINESSOS_RLS_POLICY_MATRIX.md`
 - `BUSINESSOS_ERD_SCHEMA_CROSSWALK.md`
-- `PHASE0_DECISION_REGISTER.md` v3.0
-- `REQUIREMENTS_VAULT.md` v2.1
+- `PHASE0_DECISION_REGISTER.md` — DEC-001 through DEC-024
+- `REQUIREMENTS_VAULT.md`
+- `BUSINESSOS_TABLE_LEVEL_CROSSWALK.md`
+- `BUSINESSOS_TABLE_LEVEL_RLS_DESIGN.md`
+- `BUSINESSOS_PHYSICAL_SCHEMA_DECISION.md`
+- `BUSINESSOS_ROLE_ATOMIC_PERMISSION_MATRIX.md`
+- `BUSINESSOS_ROLE_PERMISSION_ASSIGNMENT_BASELINE.md`
 
-The source documents consistently state that they are planning artifacts. No production SQL, deployed RLS, storage policy, backup or authorization test evidence was found in the reviewed materials.
+The source documents remain planning artifacts. No production SQL, deployed RLS, Storage policy, backup or authorization test evidence was found in the inspected branch root.
 
 ## Blocking findings
 
 ### DB-001 — Scope registry integrity
-The recommended `business_scopes` registry needs concrete PostgreSQL DDL: exactly-one-owner CHECK, unique owner mapping, composite keys and tenant/scope consistency FKs. A free-form scope ID is insufficient.
+A constrained `business_scopes` registry proposal exists. It requires exactly-one-owner CHECK constraints, unique owner mapping, composite keys and tenant/scope consistency FKs. It is not executable or specialist-approved DDL.
 
 ### DB-002 — File parent integrity
-`files_metadata(parent_type,parent_id)` is polymorphic and cannot by itself provide a normal FK. Introduce a typed parent registry or explicit typed relationship tables before uploads are implemented. Storage object policies must derive ownership from validated metadata.
+The polymorphic `files_metadata(parent_type,parent_id)` shape cannot by itself provide a normal FK. Typed link tables or a constrained parent registry are proposed. Final parent types, FKs and Storage authorization remain open.
 
 ### DB-003 — Integration owner integrity
-`integration_connections` can be platform- or business-owned. The ERD itself flags that this must not be an unvalidated polymorphic owner ID. Decide separate owner columns with constraints or separate platform/business connection tables.
+A constrained platform/business owner model is proposed. Final FK structure, secret storage, rotation, revocation and connection lifecycle remain open.
 
 ### DB-004 — Atomic role assignment
-The permission catalogue contains atomic keys, but role-to-key assignment is not yet a complete executable matrix. Produce a role × permission × scope × approval × separation-of-duties mapping and prevent self-escalation.
+A 13-role atomic permission mapping and separate role-assignment baseline now exist. Conditional grants, delegators, scope predicates, approval rules, separation of duties and self-escalation prevention still require final technical/Owner review. Do not seed production grants from a planning matrix.
 
 ### DB-005 — RLS implementation and evidence
-The RLS matrix is a logical design only. No evidence of RLS-enabled tables, SQL policies, helper-function review or positive/negative tests is present. Do not expose tables until each CRUD operation is independently implemented and verified.
+The table-family RLS design is logical only. No evidence of RLS-enabled tables, SQL policies, helper-function review or positive/negative tests is present. Do not expose tables until every CRUD operation is implemented and verified.
 
 ### DB-006 — Financial workflow integrity
-Clarify invoice immutability after issue, payment-provider event idempotency, refund request/approval/provider confirmation, amount ceilings, subscription state transitions and append-only audit rules. Provider selection remains deferred under DEC-021.
+Invoice immutability, payment-event idempotency, refund request/approval/provider confirmation, amount ceilings, subscription state transitions and append-only audit rules need detailed state-machine and constraint review. Payment provider selection remains deferred under DEC-021.
 
 ### DB-007 — Storage security
 Private bucket strategy, object-key format, upload authorization, MIME/size limits, malware handling where appropriate, signed URL expiry, metadata linkage and Storage RLS remain unimplemented/provider-dependent.
@@ -47,23 +52,26 @@ Retention periods, deletion exceptions, privacy/legal obligations, Supabase plan
 
 ## Decision alignment
 
-- DEC-022: founder-business is a distinct logical scope; physical schema still requires technical validation.
+- DEC-022: founder-business is a distinct logical scope; physical schema requires technical validation.
 - DEC-023: predefined tenant roles only; custom roles deferred.
 - DEC-024: contacts isolated by workspace/scope by default.
 - DEC-021: payment provider selection deferred.
-- DEC-011/012/015/017/018/019/020 remain planning baselines and require implementation evidence before operational claims.
+- DEC-011/012/015/017/018/019/020 are planning baselines and require implementation evidence before operational claims.
 
-## Phase 0 closeout checklist
+## Consolidated Phase 0 closeout evidence
 
-- [ ] Repository inventory and root document index fully verified.
-- [ ] Every Requirements Vault requirement has an owner, dependency, acceptance test and phase.
-- [ ] All 49 dictionary tables mapped to ERD, permission family, RLS family and owner scope.
-- [ ] All 13 roles mapped to exact atomic permission keys, including explicit denials.
-- [ ] Scope registry, composite FK and polymorphic ownership designs technically reviewed.
-- [ ] Privacy, retention and deletion requirements reviewed for intended launch jurisdictions.
-- [ ] Actual Supabase plan limits, backup/restore capabilities and cost constraints verified.
-- [ ] Deployment and rollback steps rehearsed in a non-production environment.
-- [ ] Phase 0 evidence pack reviewed and explicit owner approval obtained before Phase 1.
+- [x] Current branch root inventory: 33 Markdown files verified.
+- [x] README links: 32 links checked; no missing filenames in the root listing.
+- [x] All 49 schema dictionary tables mapped in the table-level crosswalk to logical owner, authorization family and design gate.
+- [x] 13 role contexts documented in the role/atomic permission planning baseline.
+- [x] Physical scope, file ownership and integration ownership options documented as proposals.
+- [x] Table-family CRUD/RLS design baseline documented.
+- [x] Provider/hosting constraints and limitations recorded.
+- [~] Detailed child requirements still need decomposition before each module enters development.
+- [~] PostgreSQL constraints, atomic grants, financial state machines and storage ownership require specialist/Owner review.
+- [~] Supabase project plan/settings, legal/privacy obligations, retention schedule, RPO/RTO and restore evidence remain unavailable.
+- [ ] No deployment/rollback rehearsal is possible before implementation and a permitted non-production host exists.
+- [ ] Final evidence-pack review and explicit Phase 0 closeout acceptance remain pending.
 
 ## Explicit non-claims
 
