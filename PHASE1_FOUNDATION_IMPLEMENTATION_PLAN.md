@@ -43,13 +43,13 @@ npm run build
 npm run dev
 ```
 
-A successful GitHub file commit is not a successful application build. Build and browser tests remain **Not yet run** until the project is installed and executed in a real Node environment.
+A successful GitHub file commit is not a successful application build. Build and browser tests remain **Not yet run** until the project is installed and executed in a real Node environment. In the available runtime, GitHub and npm registry DNS resolution failed (`Could not resolve host: github.com`; npm `EAI_AGAIN`), so dependency installation cannot currently complete.
 
 ## 4. Explicit non-functional items
 
 No authentication, database connection, Supabase client, API, customer form submission, payment, AI provider, file upload, analytics, notification, live pricing or deployment is implemented. Public-site links are section anchors, not simulated product workflows.
 
-External font requests were removed; the page uses system font fallbacks. The language toggle updates page language and document title. No secret or environment variable is required for this static foundation.
+External font requests were removed; the page uses system font fallbacks. The language toggle updates page language and document title, and the remaining public navigation/illustration labels are localized. Page metadata and a data-URI SVG favicon are included. No secret or environment variable is required for this static foundation.
 
 ## 5. Phase 1 acceptance checklist
 
@@ -61,12 +61,15 @@ External font requests were removed; the page uses system font fallbacks. The la
 - [x] Skip link, focus styling and reduced-motion CSS authored.
 - [x] External Google Fonts dependency removed; system font stack retained.
 - [x] Remaining key public navigation and footer labels localized in Hindi/English.
+- [x] Illustration labels, navigation landmarks and workspace labels localized for Hindi/English.
+- [x] Page metadata, social preview metadata and lightweight SVG favicon added.
 - [ ] npm dependency installation completed.
 - [ ] TypeScript check passed.
 - [ ] Production build passed.
 - [ ] Browser refresh, keyboard and responsive viewport tests passed.
 - [ ] Android device/browser verification passed.
-- [ ] Hosting provider approved and deployment tested.
+- [ ] Hosting provider policy and intended use approved; no provider selected yet.
+- [ ] Preview/production deployment and direct-refresh behavior verified after build and provider approval.
 
 ## 6. Next implementation sequence
 
