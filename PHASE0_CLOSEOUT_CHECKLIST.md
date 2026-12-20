@@ -1,7 +1,7 @@
 # BusinessOS — Phase 0 Closeout Checklist
 
 **Decision date:** 20 December 2026  
-**Reviewed baseline:** `phase0-documentation-alignment`  
+**Reviewed baseline:** Phase 0 PR #1 merged into `main`  
 **Phase 1 branch:** `phase1-foundation-mainline`  
 **Status:** **CLOSED for planning/documentation baseline; carry-forward gates remain active.**
 
