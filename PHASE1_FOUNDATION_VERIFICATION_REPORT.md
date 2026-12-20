@@ -34,10 +34,10 @@ The current `phase1-foundation-mainline` source files were fetched from GitHub a
 
 | Check | Result | Evidence |
 |---|---|---|
-| GitHub branch/PR state | Passed | PR #1 and #2 are open, draft, not merged; PR #2 currently reports mergeable. |
+| GitHub branch/PR state | Passed | Phase 0 PR #1 merged; superseded PR #2 closed; Phase 1 PR #3 open, ready for review, not merged. |
 | Root-only source layout | Passed by repository inspection | Source and configuration files are at repository root. |
 | External font dependency scan | Passed | `styles.css` contains no `@import` font request. |
-| npm dependency installation | Blocked | Direct npm registry request failed with DNS resolution error `EAI_AGAIN`; GitHub clone also failed because `github.com` could not be resolved. |
+| npm dependency installation | Blocked | Direct npm registry request failed with DNS resolution error `EAI_AGAIN`; GitHub clone was retried and again failed because `github.com` could not be resolved. |
 | TypeScript typecheck | Not run | Dependencies and React/Vite type declarations could not be installed. |
 | Vite production build | Not run | Dependencies unavailable. |
 | Browser/keyboard/responsive tests | Not run | Runtime preview unavailable. |
@@ -52,8 +52,8 @@ The current `phase1-foundation-mainline` source files were fetched from GitHub a
 2. Run `npm run typecheck` and `npm run build`; fix any failures.
 3. Run browser checks at mobile, tablet and desktop widths, including keyboard navigation and no-horizontal-overflow checks.
 4. Verify the mobile bottom navigation on an Android browser.
-5. Keep hosting selection and deployment blocked until the provider-policy review is complete and the owner explicitly approves deployment.
-6. Review the documented Netlify Free candidate's current commercial-use terms, monthly credit cap and account eligibility; keep paid upgrades/auto-recharge disabled. Netlify is not connected or deployed.
+5. Netlify Free is the selected target for the Phase 1 static frontend only. Confirm account eligibility and any required adult/guardian ownership before account use; no account is connected and no deployment has occurred.
+6. Keep paid upgrades/auto-recharge disabled. Deploy only after build, browser/device checks, and explicit release approval.
 7. Keep Cloudflare Pages as a secondary candidate only; its free plan is described for personal/hobby projects, so it is not selected for this commercial platform.
 
 ## Truthful status
