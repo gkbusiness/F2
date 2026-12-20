@@ -44,7 +44,8 @@
 3. Run browser checks at mobile, tablet and desktop widths, including keyboard navigation and no-horizontal-overflow checks.
 4. Verify the mobile bottom navigation on an Android browser.
 5. Keep hosting selection and deployment blocked until the provider-policy review is complete and the owner explicitly approves deployment.
-6. Review Cloudflare Pages/Workers current service limits and Free-plan conditions for this specific commercial use before choosing it; current docs describe build quotas and static asset limits but do not constitute approval of this use case.
+6. Review the documented Netlify Free candidate's current commercial-use terms, monthly credit cap and account eligibility; keep paid upgrades/auto-recharge disabled. Netlify is not connected or deployed.
+7. Keep Cloudflare Pages as a secondary candidate only; its free plan is described for personal/hobby projects, so it is not selected for this commercial platform.
 
 ## Truthful status
 
