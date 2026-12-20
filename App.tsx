@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 
 const copy = {
   en: {
+    pageTitle: "BusinessOS — A clearer way to run your business",
     nav: ["Platform", "Workspaces", "Capabilities", "Principles"],
     eyebrow: "THE BUSINESS OPERATING PLATFORM",
     title: "A clearer way to",
@@ -71,6 +72,7 @@ const copy = {
     staffTag: "03 / STAFF"
   },
   hi: {
+    pageTitle: "BusinessOS — बिज़नेस चलाने का स्पष्ट तरीका",
     nav: ["प्लेटफ़ॉर्म", "वर्कस्पेस", "क्षमताएँ", "सिद्धांत"],
     eyebrow: "बिज़नेस ऑपरेटिंग प्लेटफ़ॉर्म",
     title: "बिज़नेस चलाने का",
@@ -164,7 +166,7 @@ export default function App() {
 
   useEffect(() => {
     document.documentElement.lang = locale;
-    document.title = locale === "en" ? "BusinessOS — A clearer way to run your business" : "BusinessOS — बिज़नेस चलाने का स्पष्ट तरीका";
+    document.title = t.pageTitle;
   }, [locale]);
 
   useEffect(() => {
