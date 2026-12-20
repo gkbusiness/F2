@@ -85,7 +85,7 @@ GitHub Pages production use is blocked by its published restrictions for free ho
 - **Repository inventory and README link check:** verified for the selected branch root.
 - **Architecture and database authorization design:** substantial proposals exist; specialist/owner review remains.
 - **External provider/legal evidence:** incomplete.
-- **Application implementation and runtime tests:** not started.
+- **Application implementation:** public Phase 1 foundation authored on its branch; runtime/build/browser/device verification remains pending.
 - **Formal Phase 0 status:** **CLOSED for planning/documentation baseline**, with carry-forward gates still active.
 - **Phase 1:** authorized and In Development; runtime/build/device checks remain pending.
 
