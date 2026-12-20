@@ -1,14 +1,16 @@
 # BusinessOS Implementation Roadmap and Acceptance Gates
 
-## Phase 0 — Product Architecture (current)
-Deliver: feature inventory; requirements vault; module boundaries; dependency map; data model; security model; root-only delivery strategy; deployment strategy; design system; motion system; test strategy; risks and open decisions.
+## Phase 0 — Product Architecture (closed for planning baseline)
+Deliver: feature inventory; requirements vault; module boundaries; dependency map; logical data model; security model; root-only delivery strategy; deployment strategy; design system; motion system; test strategy; risks and decision register.
 
-Exit gate: Owner reviews and approves the architecture baseline. No production code is implied by Phase 0 documents.
+Closeout: Owner instructed final closeout and Phase 1 start on 20 December 2026. Technical/provider/legal items that cannot be evidenced from the repository are carried forward as mandatory gates. See `PHASE0_FINAL_CLOSEOUT_DECISION.md`. This is not a production-readiness declaration.
 
-## Phase 1 — Foundation
-Scope: root-level repository setup; React/TypeScript/Vite foundation; original global design system; public website; horizontal desktop navigation; responsive top/bottom mobile navigation; theme; Hindi/English framework; accessibility foundations; GitHub Pages build configuration.
+## Phase 1 — Foundation (In Development)
+Scope: root-level React/TypeScript/Vite setup; original design-system foundation; bilingual public landing page; horizontal desktop navigation; responsive mobile bottom navigation; no-sidebar layout; accessibility foundations.
 
-Acceptance: clean install/build; no blank page; no broken imports; no sidebar at any viewport; mobile no-overflow; keyboard navigation; reduced motion; direct route/refresh verified; deployment assumptions tested. Public content uses verified facts or clearly marked unpublished placeholders.
+Started files: `package.json`, `index.html`, `main.tsx`, `App.tsx`, `styles.css`, `vite.config.ts`, `tsconfig.json`, `.gitignore`.
+
+Acceptance: install, typecheck and build; no blank page or broken imports; no sidebar at any viewport; mobile no-overflow; keyboard navigation; reduced motion; direct route/refresh; Android and desktop browser verification. No production host is selected and deployment is not part of this initial code commit.
 
 ## Phase 2 — Authentication and Identity
 Scope: managed authentication; registration/login/recovery; profiles; tenant memberships; role/permission model; account states; secure sessions.
