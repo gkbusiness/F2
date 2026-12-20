@@ -1,7 +1,7 @@
 # BusinessOS — Phase 1 Foundation Verification Report
 
 **Date:** 20 December 2026  
-**Branch:** `phase1-foundation`  
+**Branch:** `phase1-foundation-mainline`  
 **Status:** In Development — static review completed; runtime verification blocked by package-registry network access.
 
 ## Verified from repository source
@@ -25,6 +25,10 @@
 - External Google Fonts import was removed; system font fallbacks are used.
 - No Supabase client, authentication, payment, customer data, live form submission, AI provider or production integration is present.
 - No secret or environment file is required by this static foundation.
+
+## Additional source verification — 20 December 2026
+
+The current `phase1-foundation-mainline` source files were fetched from GitHub and the committed verifier's checks were independently reproduced against those exact contents. **19/19 source-level checks passed**, including bilingual key parity/references, in-page targets, unique IDs, skip-link target, document language/title updates, no-sidebar rule, no external font dependency, responsive breakpoints, reduced-motion, focus visibility, metadata/favicon, React entry imports, build scripts, 44px navigation targets and 320px minimum viewport baseline. This is an independent source inspection, not execution of `verify-foundation.mjs` in a local Node checkout and not a browser/build test.
 
 ## Verification attempted
 
