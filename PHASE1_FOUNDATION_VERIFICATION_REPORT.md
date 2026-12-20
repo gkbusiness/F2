@@ -15,6 +15,7 @@
 - All in-page anchor links resolve to existing IDs; no duplicate IDs were detected.
 - Selected muted-text color pairs were checked against their authored light/dark surfaces (e.g. 5.01:1 on the main light surface and 4.93:1 in the footer). This is a targeted source-level contrast check, not a full WCAG audit.
 - Page metadata includes a concise description, Open Graph/Twitter preview metadata and an inline SVG favicon.
+- Root-level `netlify.toml` sets the Vite build command, `dist` publish directory, Node 22 and baseline security headers.
 - Added a dependency-free `verify-foundation.mjs` source-check script and `npm run verify:source` command; execution of the committed script remains pending in a network-enabled checkout.
 - Desktop navigation is horizontal; mobile navigation is a fixed bottom bar.
 - No sidebar component or sidebar navigation is present in the inspected application source.
@@ -53,5 +54,6 @@
 
 - Source-level foundation: authored and committed.
 - Runtime/build verification: pending.
+- Static hosting target/configuration: selected/configured for Netlify Free; account connection and deployment pending.
 - Phase 1: In Development.
 - No feature is claimed Functional, Tested, Approved or Released on the basis of this report.
