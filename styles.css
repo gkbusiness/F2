@@ -116,7 +116,18 @@ h1, h2, h3, p { margin-top: 0; }
 :focus-visible { outline: 3px solid #76a0ed; outline-offset: 3px; }
 @media (max-width: 1000px) {
   .topbar { padding: 0 28px; }
-  .hero { padding: 70px 28px; gap: 25px; }
+  .hero {
+    min-height: auto;
+    grid-template-columns: 1fr;
+    padding: 70px 28px 82px;
+    gap: 28px;
+  }
+  .hero-copy { max-width: 720px; }
+  .hero-visual {
+    width: min(100%, 520px);
+    min-height: 470px;
+    margin: 0 auto;
+  }
   .section-wrap { padding-left: 28px; padding-right: 28px; }
   .feature-grid { grid-template-columns: repeat(2, 1fr); }
   .principles-section { gap: 38px; }
@@ -133,7 +144,13 @@ h1, h2, h3, p { margin-top: 0; }
   .hero h1 { font-size: clamp(39px, 10vw, 54px); letter-spacing: -2px; }
   .hero-intro { font-size: 14px; }
   .hero-note { margin-top: 30px; }
-  .hero-visual { min-height: 320px; transform: scale(.78); margin: -5px -30px; }
+  .hero-visual {
+    width: 100%;
+    min-height: 320px;
+    transform: scale(.68);
+    transform-origin: center center;
+    margin: -8px auto;
+  }
   .orbit-one { width: 290px; height: 290px; }
   .orbit-two { width: 390px; height: 390px; }
   .visual-caption { bottom: -38px; white-space: nowrap; }
