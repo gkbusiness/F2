@@ -1,8 +1,8 @@
 # BusinessOS Requirements Vault — Current Planning Baseline
 
-**Version:** 2.1  
+**Version:** 2.2  
 **Date:** 20 December 2026  
-**Status:** Requirements baseline prepared; Phase 0 closeout review in progress.
+**Status:** Phase 0 planning baseline closed with carry-forward gates; Phase 1 foundation in development.
 
 ## 1. Status vocabulary
 
@@ -22,10 +22,10 @@ A planning decision approved in `PHASE0_DECISION_REGISTER.md` does not make an a
 
 | ID | Requirement | Planning status | Acceptance evidence |
 |---|---|---|---|
-| BOS-CORE-001 | Official name is BusinessOS everywhere | Designed | Branding/content audit |
-| BOS-NAV-001 | No sidebar at any screen/breakpoint | Designed | UI route and viewport audit |
-| BOS-NAV-002 | Desktop horizontal/contextual navigation | Planned | Keyboard and responsive tests |
-| BOS-NAV-003 | Responsive mobile top/adaptive bottom navigation | Planned | Android/iOS viewport tests |
+| BOS-CORE-001 | Official name is BusinessOS everywhere | In Development | Public app source uses BusinessOS; full content audit pending |
+| BOS-NAV-001 | No sidebar at any screen/breakpoint | In Development | Public app authored without sidebar; viewport verification pending |
+| BOS-NAV-002 | Desktop horizontal/contextual navigation | In Development | Public desktop navigation authored; keyboard/viewport tests pending |
+| BOS-NAV-003 | Responsive mobile top/adaptive bottom navigation | In Development | Mobile bottom navigation authored; Android viewport tests pending |
 | BOS-ARCH-001 | Modular Monolith before justified service split | Designed | Architecture review |
 | BOS-ARCH-002 | Founder business and customer workspace are separate contexts | Designed | Permission/data-boundary review |
 | BOS-DEL-001 | Delivered files at repository root | Designed | ZIP/repository root listing |
@@ -35,8 +35,8 @@ A planning decision approved in `PHASE0_DECISION_REGISTER.md` does not make an a
 | BOS-SEC-001 | Server-side and database authorization | Planned | Negative permission tests |
 | BOS-SEC-002 | Tenant isolation for all tenant-owned records | Planned | Cross-tenant RLS tests |
 | BOS-SEC-003 | Workspace-scoped memberships and role grants | Designed | Multi-workspace access tests |
-| BOS-I18N-001 | Hindi and English support | Planned | Locale/content tests |
-| BOS-A11Y-001 | Keyboard, focus, labels, contrast, assistive technology | Planned | Accessibility audit |
+| BOS-I18N-001 | Hindi and English support | In Development | Public landing language toggle authored; full app localization pending |
+| BOS-A11Y-001 | Keyboard, focus, labels, contrast, assistive technology | In Development | Skip link, focus styles and reduced-motion support authored; audit pending |
 | BOS-MOTION-001 | Central motion tokens and reduced-motion support | Designed | Motion/reduced-motion tests |
 | BOS-COST-001 | Free-first; paid services require explicit approval | Designed | Dependency/cost review |
 | BOS-QA-001 | No feature release without acceptance evidence | Designed | Release checklist |
@@ -83,16 +83,22 @@ ID ranges reserve traceable identifiers; they do not imply every child requireme
 
 ## 5. Requirement-to-code and evidence map
 
-No application source implementation is currently claimed. Therefore code-file mappings and test-evidence links are intentionally **Not yet assigned**. Populate this table only after repository source files exist and have been inspected.
+The first Phase 1 public foundation files have been committed on `phase1-foundation`. Source mapping is assigned only where a file exists. Build and browser evidence remains pending.
 
-| Requirement ID | Planned source file(s) | Test/evidence reference | Status |
+| Requirement ID | Source file(s) | Test/evidence reference | Status |
 |---|---|---|---|
-| BOS-NAV-001 | Not yet assigned | Not yet available | Planned |
-| BOS-ARCH-002 | Not yet assigned | Not yet available | Designed |
-| BOS-SEC-001 | Not yet assigned | Not yet available | Planned |
-| BOS-SEC-002 | Not yet assigned | Not yet available | Planned |
-| BOS-I18N-001 | Not yet assigned | Not yet available | Planned |
-| BOS-A11Y-001 | Not yet assigned | Not yet available | Planned |
+| BOS-CORE-001 | `App.tsx`, `index.html` | Source review; full branding audit pending | In Development |
+| BOS-PUB-001 | `App.tsx`, `index.html` | Public landing page source; build/browser test pending | In Development |
+| BOS-NAV-001 | `App.tsx`, `styles.css` | No-sidebar structure authored; viewport audit pending | In Development |
+| BOS-NAV-002 | `App.tsx`, `styles.css` | Desktop horizontal nav authored; keyboard test pending | In Development |
+| BOS-NAV-003 | `App.tsx`, `styles.css` | Mobile bottom nav authored; Android viewport test pending | In Development |
+| BOS-I18N-001 | `App.tsx` | English/Hindi public copy and toggle authored; locale test pending | In Development |
+| BOS-A11Y-001 | `App.tsx`, `styles.css` | Skip link, focus and reduced-motion rules authored; accessibility audit pending | In Development |
+| BOS-DSN-001 | `styles.css` | Initial responsive style tokens/layout authored; design QA pending | In Development |
+| BOS-ARCH-001 | `package.json`, `vite.config.ts`, `tsconfig.json` | Configuration review; clean build pending | In Development |
+| BOS-DEL-001 | Root-level source/config files | Root listing; packaging test pending | In Development |
+
+No backend, auth, database or tenant-isolation source mapping is assigned because those capabilities have not been implemented. Do not infer test success from a Git commit.
 
 Add a row for every detailed child requirement before its module enters development. Do not invent code paths or evidence links.
 
