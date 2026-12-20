@@ -13,7 +13,7 @@ BusinessOS is an integrated business operating system and digital business platf
 - [Phase 1 foundation verification report](PHASE1_FOUNDATION_VERIFICATION_REPORT.md)
 - [Phase 1 source: App.tsx](App.tsx)
 - [Phase 1 styles: styles.css](styles.css)
-- [GitHub-only deployment constraint and Pages policy boundary](GITHUB_ONLY_DEPLOYMENT_CONSTRAINT.md)
+- [GitHub source and hosting decision history](GITHUB_ONLY_DEPLOYMENT_CONSTRAINT.md)
 - [Deployment readiness and release gates](DEPLOYMENT_GUIDE.md)
 
 ## Open the website preview
@@ -38,10 +38,10 @@ StackBlitz may need time to import the public repository and install npm depende
 - Database: PostgreSQL
 - Architecture: Modular Monolith
 
-**Hosting decision:** GitHub Pages is not suitable for the intended commercial SaaS frontend under its published free-hosting policy. Netlify Free is selected as the target for the Phase 1 static public frontend only; the plan permits commercial use but has a 300-credit monthly hard cap and may pause projects at the limit. `netlify.toml` contains the Vite build/output and baseline security headers. No Netlify account is connected and no deployment has occurred. Account eligibility and any required adult/guardian account ownership must be confirmed before connection. Keep paid upgrades disabled. Supabase remains the planned backend.
+**Hosting decision:** GitHub remains the canonical source repository. The currently approved hosting direction is Cloudflare Workers with Workers Static Assets, connected to this GitHub repository. GitHub Pages is not selected for the intended commercial SaaS. Cloudflare deployment is not yet independently verified. Supabase remains the planned backend.
 
 ## Phase 1 foundation files
-- `package.json`, `index.html`, `main.tsx`, `App.tsx`, `styles.css`, `vite.config.ts`, `tsconfig.json`, `.gitignore`, `verify-foundation.mjs`, `netlify.toml`.
+- `package.json`, `index.html`, `main.tsx`, `App.tsx`, `styles.css`, `vite.config.ts`, `wrangler.jsonc`, `tsconfig.json`, `.gitignore`, `verify-foundation.mjs`.
 - Root-only source layout is intentional; do not create a nested `src/` folder without an explicit requirements change.
 - Source-only checks (no package install needed): `node verify-foundation.mjs` or `npm run verify:source`.
 - Local setup: `npm install`, then `npm run typecheck`, `npm run build`, `npm run dev`.
