@@ -7,6 +7,12 @@
 
 BusinessOS is an integrated business operating system and digital business platform. India is the initial market, with Hindi and English as primary languages. The founder-operated digital-services business and customer-operated workspaces are separate operating contexts with separate permissions and data boundaries.
 
+### Database deep-dive (Phase 0 planning)
+- `BUSINESSOS_TABLE_LEVEL_CROSSWALK.md`
+- `BUSINESSOS_TABLE_LEVEL_RLS_DESIGN.md`
+- `BUSINESSOS_ROLE_PERMISSION_ASSIGNMENT_BASELINE.md`
+- `BUSINESSOS_PHASE0_DATABASE_AUTHORIZATION_DEEP_AUDIT.md`
+
 ## Approved technology baseline
 
 - Frontend: React + TypeScript + Vite
