@@ -50,7 +50,7 @@ DEC-001 through DEC-020 and DEC-022 through DEC-024 are approved planning baseli
 | P0-003 | Physical PostgreSQL scope model | Reviewed DDL proposal, FK/CHECK/index matrix |
 | P0-004 | File parent ownership | Typed parent registry or explicit typed FK design |
 | P0-005 | Integration connection ownership | Constrained owner model and secret lifecycle |
-| P0-006 | Atomic role grants | Reviewed role × permission × scope × approval matrix |
+| P0-006 | Atomic role grants | Owner-reviewed role × permission × scope × approval matrix |
 | P0-007 | RLS and storage enforcement | SQL policies plus positive/negative automated tests in non-production |
 | P0-008 | Financial state integrity | Reviewed state machines, idempotency and separation-of-duties design |
 | P0-009 | Retention/legal obligations | Jurisdiction/data-category review and approved retention schedule |
@@ -64,7 +64,12 @@ DEC-001 through DEC-020 and DEC-022 through DEC-024 are approved planning baseli
 - GitHub Pages terms state that Pages is not intended or allowed as free hosting for an online business, e-commerce site or website primarily facilitating commercial transactions or commercial SaaS. BusinessOS's intended commercial SaaS use therefore requires a different approved production frontend host. Do not deploy the production SaaS frontend to Pages based on the earlier stack note without resolving this conflict.
 - This review does not select or purchase a replacement provider.
 
-## 6. Phase 0 disposition
+## 6. Additional design work completed
+
+- A constrained scope-registry strategy is now recommended over an unconstrained polymorphic scope ID; this remains a proposal pending technical review.
+- A role × atomic permission assignment matrix has been drafted for all listed atomic keys and 13 role contexts. Conditional grants still require exact delegation, scope, assignment and approval rules; the matrix is not production seed data.
+
+## 7. Phase 0 disposition
 
 **Documentation baseline:** Substantially prepared and consolidated.  
 **Repository inventory:** Verified for the selected branch root.  
