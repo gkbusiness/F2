@@ -9,7 +9,11 @@
 - Root-level React + TypeScript + Vite source/configuration files are present.
 - Public landing experience contains English and Hindi copy.
 - Language toggle updates the document language and localized page title.
-- Remaining navigation landmarks, workspace role labels and illustration labels are localized.
+- Remaining navigation landmarks, workspace role labels, illustration labels and workspace eyebrow are localized.
+- Main content skip-link target is programmatically focusable; decorative symbols are hidden from assistive technology.
+- English/Hindi dictionaries both contain 43 keys; all referenced translation keys resolve.
+- All in-page anchor links resolve to existing IDs; no duplicate IDs were detected.
+- Selected muted-text color pairs were checked against their authored light/dark surfaces (e.g. 5.01:1 on the main light surface and 4.93:1 in the footer). This is a targeted source-level contrast check, not a full WCAG audit.
 - Page metadata includes a concise description, Open Graph/Twitter preview metadata and an inline SVG favicon.
 - Desktop navigation is horizontal; mobile navigation is a fixed bottom bar.
 - No sidebar component or sidebar navigation is present in the inspected application source.
@@ -23,7 +27,7 @@
 
 | Check | Result | Evidence |
 |---|---|---|
-| GitHub branch/PR state | Passed | PR #1 and #2 are open, draft, not merged; both currently report mergeable. |
+| GitHub branch/PR state | Passed | PR #1 and #2 are open, draft, not merged; PR #2 currently reports mergeable. |
 | Root-only source layout | Passed by repository inspection | Source and configuration files are at repository root. |
 | External font dependency scan | Passed | `styles.css` contains no `@import` font request. |
 | npm dependency installation | Blocked | Direct npm registry request failed with DNS resolution error `EAI_AGAIN`; GitHub clone also failed because `github.com` could not be resolved. |
@@ -31,6 +35,7 @@
 | Vite production build | Not run | Dependencies unavailable. |
 | Browser/keyboard/responsive tests | Not run | Runtime preview unavailable. |
 | Android device verification | Not run | Requires a running preview on a device/browser. |
+| GitHub Actions CI | Not configured / no runs | No workflow runs are associated with the current Phase 1 PR head. |
 
 ## Required next gates
 
