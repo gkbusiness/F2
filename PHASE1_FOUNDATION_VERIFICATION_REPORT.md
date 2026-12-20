@@ -15,7 +15,7 @@
 - All in-page anchor links resolve to existing IDs; no duplicate IDs were detected.
 - Selected muted-text color pairs were checked against their authored light/dark surfaces (e.g. 5.01:1 on the main light surface and 4.93:1 in the footer). This is a targeted source-level contrast check, not a full WCAG audit.
 - Page metadata includes a concise description, Open Graph/Twitter preview metadata and an inline SVG favicon.
-- Root-level `netlify.toml` sets the Vite build command, `dist` publish directory, Node 22 and baseline security headers.
+- Root-level `wrangler.jsonc` configures the Worker name, compatibility date and SPA asset fallback; `vite.config.ts` includes the Cloudflare Vite plugin.
 - Added a dependency-free `verify-foundation.mjs` source-check script and `npm run verify:source` command; execution of the committed script remains pending in a network-enabled checkout.
 - Desktop navigation is horizontal; mobile navigation is a fixed bottom bar.
 - Language control and mobile navigation links have a minimum 44px touch-target height in the authored CSS; device-level usability still requires Android verification.
@@ -52,14 +52,14 @@ The current `phase1-foundation-mainline` source files were fetched from GitHub a
 2. Run `npm run typecheck` and `npm run build`; fix any failures.
 3. Run browser checks at mobile, tablet and desktop widths, including keyboard navigation and no-horizontal-overflow checks.
 4. Verify the mobile bottom navigation on an Android browser.
-5. Netlify Free is the selected target for the Phase 1 static frontend only. Confirm account eligibility and any required adult/guardian ownership before account use; no account is connected and no deployment has occurred.
+5. Cloudflare Workers is the approved target. Verify GitHub repository integration, build success and preview behavior before any release; account connection and deployment status require direct dashboard evidence.
 6. Keep paid upgrades/auto-recharge disabled. Deploy only after build, browser/device checks, and explicit release approval.
-7. Keep Cloudflare Pages as a secondary candidate only; its free plan is described for personal/hobby projects, so it is not selected for this commercial platform.
+7. Do not substitute Cloudflare Pages or another host without revisiting the approved Workers architecture and its deployment configuration.
 
 ## Truthful status
 
 - Source-level foundation: authored and committed.
 - Runtime/build verification: pending.
-- Static hosting target/configuration: selected/configured for Netlify Free; account connection and deployment pending.
+- Workers target/configuration: prepared in the repository; account connection, successful build and deployment are not yet independently verified.
 - Phase 1: In Development.
 - No feature is claimed Functional, Tested, Approved or Released on the basis of this report.
