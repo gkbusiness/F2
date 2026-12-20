@@ -1,6 +1,6 @@
 # BusinessOS Requirements Vault — Current Planning Baseline
 
-**Version:** 2.0  
+**Version:** 2.1  
 **Date:** 20 December 2026  
 **Status:** Requirements baseline prepared; Phase 0 closeout review in progress.
 
@@ -115,6 +115,11 @@ Never silently delete or weaken a requirement. Record change request ID, old/new
 
 ## 8. Current Phase 0 status
 
-The Owner has approved the planning decisions recorded through DEC-020 in the decision register. This is **not** approval of every technical detail or proof of implementation. Some architecture/database/permission documents still carry “owner review required” draft labels and must be reconciled before Phase 0 closeout.
+The Owner has approved the planning decisions recorded through **DEC-024** in `PHASE0_DECISION_REGISTER.md`:
+- DEC-001 through DEC-020 are approved planning baselines.
+- DEC-021 (payment provider selection) is deferred.
+- DEC-022 through DEC-024 are approved planning baselines.
 
-No application feature is currently claimed as Functional, Tested or Released. Phase 1 requires a separate explicit Owner go-ahead after Phase 0 closeout.
+These approvals do not approve every technical detail, exact retention period, provider capability, legal interpretation, production SQL, deployed policy, or implementation. Physical database constraints and provider-specific operational capabilities remain subject to technical verification.
+
+No application feature is currently claimed as Functional, Tested or Released. Phase 0 remains open until the closeout checklist and verification register are reviewed against evidence. Phase 1 requires a separate explicit Owner go-ahead.

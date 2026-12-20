@@ -1,12 +1,24 @@
 # BusinessOS — Data Lifecycle, Backup & Migration Plan (Phase 0)
 
-**Status:** Designed draft — Owner review required  
-**Version:** 0.1  
-**Date:** 20 December 2026
+**Version:** 1.0  
+**Date:** 20 December 2026  
+**Status:** Updated planning baseline; exact retention periods and provider-specific capabilities remain pending verification and approval.
 
-> Planning baseline only. No backups, restores, migrations, or retention jobs are currently configured or tested.
+> Planning baseline only. No backups, restores, migrations, retention jobs, or deletion workflows are currently configured or tested.
 
-## 1. Data classification
+## 1. Approved planning principles
+
+This document records the operational planning baseline from:
+- **DEC-011:** data retention/deletion lifecycle principles approved; exact retention periods remain TBD pending legal and provider verification.
+- **DEC-012:** backup, restore testing, documented recovery and restricted encrypted backup access are required; actual provider capabilities and plan limits must be verified before commitments.
+- **DEC-013:** authorized tenant-scoped data export in CSV/JSON with an audit record.
+- **DEC-014:** incident response must secure affected accounts/sessions, preserve evidence, notify affected users as appropriate and review recovery/prevention.
+- **DEC-015:** monitoring and audit records require restricted access and defined retention before implementation.
+- **DEC-017:** secrets must remain outside source control and client bundles.
+
+Approval of these principles does not establish provider features, legal retention periods, RPO/RTO, or an implemented backup system.
+
+## 2. Data classification
 
 | Class | Examples | Default handling |
 |---|---|---|
@@ -15,7 +27,7 @@
 | Confidential | Customer contact data, quotations, invoices, support conversations | Strict scope access, least privilege, audit sensitive access |
 | Restricted | Auth tokens, integration secrets, payment credentials, recovery tokens | Do not store raw secrets in ordinary application tables; use provider-managed secret storage |
 
-## 2. Lifecycle stages
+## 3. Lifecycle stages
 
 1. **Collection:** collect only data required for a defined workflow; record source and purpose where appropriate.
 2. **Active use:** enforce scope, role, assignment, and customer visibility.
@@ -25,9 +37,9 @@
 6. **Deletion:** support account closure and deletion requests while preserving records that must lawfully be retained.
 7. **Final purge:** remove expired data from primary systems and follow documented backup expiry behavior.
 
-## 3. Retention schedule — approval required
+## 4. Retention schedule — exact periods TBD
 
-Do not invent retention periods. The following schedule is intentionally marked **TBD** until legal, operational, and provider requirements are reviewed.
+Do not invent retention periods. The following schedule remains **TBD** until legal, operational and provider requirements are reviewed.
 
 | Data category | Proposed retention trigger | Retention period | Owner decision |
 |---|---|---|---|
@@ -43,7 +55,7 @@ Do not invent retention periods. The following schedule is intentionally marked 
 | Notifications | Delivery/read date | TBD | Pending |
 | AI usage metadata | Request date | TBD; minimize prompt content | Pending |
 
-## 4. Backup and recovery principles
+## 5. Backup and recovery principles
 
 - Select backup capabilities only after the Supabase project plan and provider terms are reviewed.
 - Define recovery point objective (RPO) and recovery time objective (RTO) before production launch.
@@ -53,9 +65,9 @@ Do not invent retention periods. The following schedule is intentionally marked 
 - Test restore into an isolated environment before claiming recoverability.
 - Document who can initiate, approve, and verify a restore.
 - Do not treat GitHub source control as a database backup.
-- Do not promise a backup frequency or retention period until provider capabilities and plan limits are confirmed.
+- Do not promise backup frequency or retention until provider capabilities and plan limits are confirmed.
 
-## 5. Migration strategy
+## 6. Migration strategy
 
 1. Keep schema changes versioned and ordered.
 2. Each migration must have a unique identifier, purpose, author, review status, and rollback/forward-repair plan.
@@ -68,7 +80,7 @@ Do not invent retention periods. The following schedule is intentionally marked 
 9. Keep application and database versions compatible during rollout.
 10. Production migration requires an approved backup/restore path and a maintenance/rollback decision.
 
-## 6. Deletion and archival controls
+## 7. Deletion and archival controls
 
 - Use `RESTRICT` for financial and audit relationships unless a reviewed legal/operational rule requires otherwise.
 - Soft deletion is not a substitute for a documented final purge.
@@ -77,7 +89,7 @@ Do not invent retention periods. The following schedule is intentionally marked 
 - Anonymize or pseudonymize where appropriate only after the data model and downstream dependencies are reviewed.
 - Record deletion requests and completion evidence without unnecessarily duplicating the deleted personal data.
 
-## 7. Operational incidents
+## 8. Operational incidents
 
 For suspected data exposure or corruption:
 1. Restrict affected access using an approved incident procedure.
@@ -88,7 +100,7 @@ For suspected data exposure or corruption:
 6. Record corrective actions and verify tenant isolation again.
 7. Notify affected parties when required by applicable law and approved policy.
 
-## 8. Open decisions before production
+## 9. Open items before production
 
 - Provider backup and restore capability and cost.
 - RPO and RTO targets.
@@ -99,7 +111,7 @@ For suspected data exposure or corruption:
 - Whether a separate staging project is available within approved budget.
 - Migration execution and rollback authority.
 
-## 9. Acceptance checklist
+## 10. Acceptance checklist
 
 - [ ] Data classification reviewed.
 - [ ] Retention periods approved.

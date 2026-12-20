@@ -33,6 +33,7 @@ GitHub Pages serves the static frontend only; it is not the backend or database 
 - `BUSINESSOS_DATABASE_ERD.md`
 - `BUSINESSOS_DATABASE_SCHEMA_DICTIONARY.md`
 - `BUSINESSOS_RLS_POLICY_MATRIX.md`
+- `BUSINESSOS_ERD_SCHEMA_CROSSWALK.md`
 - `BUSINESSOS_DATA_LIFECYCLE_AND_MIGRATION_PLAN.md`
 
 ### Governance and closeout
@@ -41,6 +42,7 @@ GitHub Pages serves the static frontend only; it is not the backend or database 
 - `PHASE0_CLOSEOUT_CHECKLIST.md`
 - `PHASE0_OPEN_VERIFICATION_REGISTER.md`
 - `PHASE0_AUDIT_FINDINGS.md`
+- `BUSINESSOS_PHASE0_DOCUMENT_ALIGNMENT_AUDIT.md`
 
 ## Non-negotiable rules
 
