@@ -31,12 +31,14 @@ The root-only delivery constraint is preserved; source files are intentionally p
 | `vite.config.ts` | Vite + React configuration |
 | `tsconfig.json` | Strict TypeScript compiler settings |
 | `.gitignore` | Local dependencies, build output and environment files |
+| `verify-foundation.mjs` | Dependency-free source checks for translation parity, anchors, IDs, accessibility hooks and metadata |
 
 ## 3. Local verification commands
 
 After Node.js and npm are available in the development environment:
 
 ```bash
+node verify-foundation.mjs
 npm install
 npm run typecheck
 npm run build
@@ -63,6 +65,7 @@ External font requests were removed; the page uses system font fallbacks. The la
 - [x] Remaining key public navigation and footer labels localized in Hindi/English.
 - [x] Illustration labels, navigation landmarks and workspace labels localized for Hindi/English.
 - [x] Page metadata, social preview metadata and lightweight SVG favicon added.
+- [x] Dependency-free source verification script and `verify:source` npm command added.
 - [ ] npm dependency installation completed.
 - [ ] TypeScript check passed.
 - [ ] Production build passed.
@@ -73,7 +76,7 @@ External font requests were removed; the page uses system font fallbacks. The la
 
 ## 6. Next implementation sequence
 
-1. Run install, typecheck and build in a Node environment.
+1. Run `node verify-foundation.mjs` first; then run install, typecheck and build in a network-enabled Node environment.
 2. Fix any compiler/build issues and record evidence.
 3. Test Android-sized, tablet and desktop layouts; verify no horizontal overflow and no sidebar.
 4. Refine design tokens and reusable root-level components without introducing nested directories.
