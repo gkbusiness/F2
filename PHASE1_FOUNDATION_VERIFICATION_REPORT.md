@@ -18,6 +18,7 @@
 - Root-level `netlify.toml` sets the Vite build command, `dist` publish directory, Node 22 and baseline security headers.
 - Added a dependency-free `verify-foundation.mjs` source-check script and `npm run verify:source` command; execution of the committed script remains pending in a network-enabled checkout.
 - Desktop navigation is horizontal; mobile navigation is a fixed bottom bar.
+- Language control and mobile navigation links have a minimum 44px touch-target height in the authored CSS; device-level usability still requires Android verification.
 - No sidebar component or sidebar navigation is present in the inspected application source.
 - Founder workspace and customer workspace are represented as separate product contexts.
 - Skip link, visible keyboard focus and reduced-motion CSS are present.
