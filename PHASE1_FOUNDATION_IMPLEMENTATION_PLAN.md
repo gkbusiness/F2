@@ -49,7 +49,7 @@ A successful GitHub file commit is not a successful application build. Build and
 
 No authentication, database connection, Supabase client, API, customer form submission, payment, AI provider, file upload, analytics, notification, live pricing or deployment is implemented. Public-site links are section anchors, not simulated product workflows.
 
-Google-hosted font requests were removed; the page uses system font fallbacks. No secret or environment variable is required for this static foundation.
+External font requests were removed; the page uses system font fallbacks. The language toggle updates page language and document title. No secret or environment variable is required for this static foundation.
 
 ## 5. Phase 1 acceptance checklist
 
@@ -59,6 +59,8 @@ Google-hosted font requests were removed; the page uses system font fallbacks. N
 - [x] English/Hindi public copy and language toggle authored.
 - [x] Responsive layout and mobile bottom navigation authored.
 - [x] Skip link, focus styling and reduced-motion CSS authored.
+- [x] External Google Fonts dependency removed; system font stack retained.
+- [x] Remaining key public navigation and footer labels localized in Hindi/English.
 - [ ] npm dependency installation completed.
 - [ ] TypeScript check passed.
 - [ ] Production build passed.
