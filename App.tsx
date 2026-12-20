@@ -42,6 +42,16 @@ const content = {
     footerTagline: "Built with clarity.",
     pageTitle: "BusinessOS — Run your business with clarity",
     homeAria: "BusinessOS home",
+    desktopNavAria: "Main navigation",
+    mobileNavAria: "Mobile navigation",
+    visualAria: "Abstract illustration of connected business workspaces",
+    visualCustomers: "Customers",
+    visualOperations: "Operations",
+    visualDigital: "Digital",
+    visualGrowth: "Growth",
+    visualCaption: "ONE PLATFORM · CLEAR BOUNDARIES",
+    ownerTag: "01 / OWNER",
+    customerTag: "02 / CUSTOMER",
     skip: "Skip to content",
   },
   hi: {
@@ -85,6 +95,16 @@ const content = {
     footerTagline: "स्पष्टता के साथ निर्मित।",
     pageTitle: "BusinessOS — अपने बिज़नेस को स्पष्टता से चलाएँ",
     homeAria: "BusinessOS होम",
+    desktopNavAria: "मुख्य नेविगेशन",
+    mobileNavAria: "मोबाइल नेविगेशन",
+    visualAria: "जुड़े हुए बिज़नेस वर्कस्पेस का अमूर्त चित्र",
+    visualCustomers: "ग्राहक",
+    visualOperations: "संचालन",
+    visualDigital: "डिजिटल",
+    visualGrowth: "विकास",
+    visualCaption: "एक प्लेटफ़ॉर्म · स्पष्ट सीमाएँ",
+    ownerTag: "01 / संस्थापक",
+    customerTag: "02 / ग्राहक",
     skip: "मुख्य सामग्री पर जाएँ",
   },
 } as const;
@@ -108,7 +128,7 @@ export default function App() {
           <span className="brand-mark" aria-hidden="true">B</span>
           <span>Business<span className="brand-light">OS</span></span>
         </a>
-        <nav className="desktop-nav" aria-label="Main navigation">
+        <nav className="desktop-nav" aria-label={t.desktopNavAria}>
           <a href="#platform">{t.nav[0]}</a>
           <a href="#workspaces">{t.nav[1]}</a>
           <a href="#principles">{t.nav[2]}</a>
@@ -133,15 +153,15 @@ export default function App() {
             </div>
             <div className="hero-note"><span className="note-check">✓</span>{t.note}</div>
           </div>
-          <div className="hero-visual" aria-label="Abstract illustration of connected business workspaces" role="img">
+          <div className="hero-visual" aria-label={t.visualAria} role="img">
             <div className="visual-orbit orbit-one" />
             <div className="visual-orbit orbit-two" />
             <div className="visual-center"><span className="visual-logo">B</span><span>BusinessOS</span><small>CONNECTED WORKSPACE</small></div>
-            <div className="visual-node node-top"><span>◫</span><small>Customers</small></div>
-            <div className="visual-node node-right"><span>⌘</span><small>Operations</small></div>
-            <div className="visual-node node-bottom"><span>✳</span><small>Digital</small></div>
-            <div className="visual-node node-left"><span>↗</span><small>Growth</small></div>
-            <div className="visual-caption"><span className="live-dot" /> ONE PLATFORM · CLEAR BOUNDARIES</div>
+            <div className="visual-node node-top"><span>◫</span><small>{t.visualCustomers}</small></div>
+            <div className="visual-node node-right"><span>⌘</span><small>{t.visualOperations}</small></div>
+            <div className="visual-node node-bottom"><span>✳</span><small>{t.visualDigital}</small></div>
+            <div className="visual-node node-left"><span>↗</span><small>{t.visualGrowth}</small></div>
+            <div className="visual-caption"><span className="live-dot" /> {t.visualCaption}</div>
           </div>
         </section>
 
@@ -171,12 +191,12 @@ export default function App() {
             </div>
             <div className="workspace-cards">
               <article className="workspace-card founder-card">
-                <div className="workspace-card-top"><span className="workspace-symbol">⌂</span><span className="workspace-tag">01 / OWNER</span></div>
+                <div className="workspace-card-top"><span className="workspace-symbol">⌂</span><span className="workspace-tag">{t.ownerTag}</span></div>
                 <h3>{t.founder}</h3><p>{t.founderBody}</p>
                 <div className="workspace-lines"><i /><i /><i /></div>
               </article>
               <article className="workspace-card customer-card">
-                <div className="workspace-card-top"><span className="workspace-symbol">▦</span><span className="workspace-tag">02 / CUSTOMER</span></div>
+                <div className="workspace-card-top"><span className="workspace-symbol">▦</span><span className="workspace-tag">{t.customerTag}</span></div>
                 <h3>{t.customer}</h3><p>{t.customerBody}</p>
                 <div className="workspace-lines"><i /><i /><i /></div>
               </article>
@@ -206,7 +226,7 @@ export default function App() {
         <div className="footer-bottom"><span>© 2026 BusinessOS</span><span>{t.footerNote}</span><span>{t.footerTagline}</span></div>
       </footer>
 
-      <nav className="mobile-nav" aria-label="Mobile navigation">
+      <nav className="mobile-nav" aria-label={t.mobileNavAria}>
         <a href="#platform"><span>◫</span>{t.nav[0]}</a>
         <a href="#workspaces"><span>▦</span>{t.nav[1]}</a>
         <a href="#principles"><span>✳</span>{t.nav[2]}</a>
