@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 
 const content = {
   en: {
@@ -82,6 +82,10 @@ type Locale = keyof typeof content;
 export default function App() {
   const [locale, setLocale] = useState<Locale>("en");
   const t = content[locale];
+
+  useEffect(() => {
+    document.documentElement.lang = locale;
+  }, [locale]);
 
   return (
     <div className="site-shell">
