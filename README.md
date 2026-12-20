@@ -13,7 +13,8 @@ BusinessOS is an integrated business operating system and digital business platf
 - [Phase 1 foundation verification report](PHASE1_FOUNDATION_VERIFICATION_REPORT.md)
 - [Phase 1 source: App.tsx](App.tsx)
 - [Phase 1 styles: styles.css](styles.css)
-- [Safe Netlify deployment guide](DEPLOYMENT_GUIDE.md)
+- [GitHub-only deployment constraint and Pages policy boundary](GITHUB_ONLY_DEPLOYMENT_CONSTRAINT.md)
+- [Deployment readiness and release gates](DEPLOYMENT_GUIDE.md)
 
 ## Open the website preview
 
