@@ -1,0 +1,76 @@
+# BusinessOS — Phase 1 Foundation Implementation Plan
+
+**Date:** 20 December 2026  
+**Status:** In Development  
+**Branch:** `phase1-foundation`  
+**Parent baseline:** `phase0-documentation-alignment`
+
+## 1. Scope started
+
+- Root-level React + TypeScript + Vite application setup.
+- Original light-first visual foundation with restrained blue accents.
+- Public BusinessOS landing page.
+- Desktop horizontal navigation; responsive mobile bottom navigation.
+- No sidebar at any breakpoint.
+- English/Hindi language toggle for the public landing experience.
+- Founder-business and customer-workspace distinction.
+- Keyboard skip link, visible focus states and reduced-motion handling.
+- Truthful development-stage notice; no invented customers, prices, testimonials or performance claims.
+
+## 2. Root-level source map
+
+The root-only delivery constraint is preserved; source files are intentionally placed at repository root rather than a nested `src/` directory.
+
+| File | Responsibility |
+|---|---|
+| `package.json` | Dependencies and dev/build/typecheck scripts |
+| `index.html` | Browser entry document and metadata |
+| `main.tsx` | React bootstrap |
+| `App.tsx` | Bilingual public landing page and navigation |
+| `styles.css` | Design tokens, responsive layout, accessibility and reduced motion |
+| `vite.config.ts` | Vite + React configuration |
+| `tsconfig.json` | Strict TypeScript compiler settings |
+| `.gitignore` | Local dependencies, build output and environment files |
+
+## 3. Local verification commands
+
+After Node.js and npm are available in the development environment:
+
+```bash
+npm install
+npm run typecheck
+npm run build
+npm run dev
+```
+
+A successful GitHub file commit is not a successful application build. Build and browser tests remain **Not yet run** until the project is installed and executed in a real Node environment.
+
+## 4. Explicit non-functional items
+
+No authentication, database connection, Supabase client, API, customer form submission, payment, AI provider, file upload, analytics, notification, live pricing or deployment is implemented. Public-site links are section anchors, not simulated product workflows.
+
+Google-hosted font requests were removed; the page uses system font fallbacks. No secret or environment variable is required for this static foundation.
+
+## 5. Phase 1 acceptance checklist
+
+- [x] Root-level Vite/React/TypeScript foundation files committed.
+- [x] Public landing page source committed.
+- [x] No-sidebar navigation structure authored.
+- [x] English/Hindi public copy and language toggle authored.
+- [x] Responsive layout and mobile bottom navigation authored.
+- [x] Skip link, focus styling and reduced-motion CSS authored.
+- [ ] npm dependency installation completed.
+- [ ] TypeScript check passed.
+- [ ] Production build passed.
+- [ ] Browser refresh, keyboard and responsive viewport tests passed.
+- [ ] Android device/browser verification passed.
+- [ ] Hosting provider approved and deployment tested.
+
+## 6. Next implementation sequence
+
+1. Run install, typecheck and build in a Node environment.
+2. Fix any compiler/build issues and record evidence.
+3. Test Android-sized, tablet and desktop layouts; verify no horizontal overflow and no sidebar.
+4. Refine design tokens and reusable root-level components without introducing nested directories.
+5. Complete public-page content and legal placeholders only after verified facts and review.
+6. Keep identity/database work blocked until the relevant Phase 0 carry-forward security and provider gates are reviewed.
