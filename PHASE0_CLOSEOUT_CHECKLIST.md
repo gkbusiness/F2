@@ -20,6 +20,7 @@ Legend: [x] verified in current branch documentation/repository listing; [~] doc
 - [~] GitHub Pages was previously selected as initial static frontend host, but current GitHub policy conflicts with hosting a commercial SaaS/online business. Production hosting is blocked pending an owner-approved compatible alternative.
 - [x] Multi-tenant membership and separate workspace role scope are documented.
 - [x] 49 schema dictionary tables have a table-level logical crosswalk.
+- [x] Physical scope-registry strategy, file ownership options and integration ownership options are documented as a proposal.
 - [~] Physical scope registry constraints and same-scope composite FKs require final DDL review.
 - [~] File parent and integration owner references require referentially safe physical designs.
 - [x] No production SQL or deployed RLS is claimed.
@@ -27,7 +28,8 @@ Legend: [x] verified in current branch documentation/repository listing; [~] doc
 ## Security and operations
 - [x] Deny-by-default and server/database authorization principles are documented.
 - [x] Founder-business Owner/staff, platform roles and tenant actors are distinguished.
-- [~] Exact role × atomic permission assignments still require a fully reviewed grant matrix.
+- [x] A proposed role × atomic permission matrix covers the listed keys and role contexts.
+- [~] Conditional grants, delegators, separation of duties and exact approval rules still require final review.
 - [~] RLS, Storage policies and authorization helpers are not implemented or tested.
 - [x] Incident response, audit, export, backup and recovery planning are represented.
 - [~] Supabase public plan documentation reviewed; actual project plan/settings are not verified.
