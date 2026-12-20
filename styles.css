@@ -1,7 +1,5 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap');
-
 :root {
-  font-family: "DM Sans", "Noto Sans Devanagari", sans-serif;
+  font-family: system-ui, sans-serif;
   color: #14243b;
   background: #f7f9fc;
   font-synthesis: none;
@@ -25,8 +23,8 @@ button { font: inherit; }
 .skip-link { position: absolute; left: 16px; top: -60px; z-index: 20; padding: 12px 16px; background: #fff; border: 1px solid var(--line); border-radius: 8px; }
 .skip-link:focus { top: 12px; }
 .topbar { height: 82px; max-width: 1320px; margin: auto; padding: 0 48px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid rgba(222,230,240,.7); }
-.brand { display: inline-flex; align-items: center; gap: 10px; font: 800 19px Manrope, sans-serif; letter-spacing: -.7px; color: #13243d; }
-.brand-mark { width: 32px; height: 32px; display: grid; place-items: center; border-radius: 10px; color: white; background: #315fc2; font: 800 18px Manrope, sans-serif; box-shadow: 0 5px 12px #315fc22e; }
+.brand { display: inline-flex; align-items: center; gap: 10px; font: 800 19px system-ui, sans-serif; letter-spacing: -.7px; color: #13243d; }
+.brand-mark { width: 32px; height: 32px; display: grid; place-items: center; border-radius: 10px; color: white; background: #315fc2; font: 800 18px system-ui, sans-serif; box-shadow: 0 5px 12px #315fc22e; }
 .brand-light { font-weight: 500; color: #6e7f96; }
 .desktop-nav { display: flex; align-items: center; gap: 38px; margin-left: 60px; }
 .desktop-nav a, .header-link { color: #52647d; font-size: 13px; font-weight: 600; transition: color .2s ease; }
@@ -41,7 +39,7 @@ button { font: inherit; }
 .eyebrow { display: flex; align-items: center; gap: 10px; color: #4771c0; font-size: 10px; font-weight: 700; letter-spacing: 1.65px; text-transform: uppercase; }
 .eyebrow-line { width: 23px; height: 1px; background: #5c82ca; }
 h1, h2, h3, p { margin-top: 0; }
-.hero h1 { margin: 25px 0 22px; color: #13243d; font: 700 clamp(42px, 5vw, 66px)/1.12 Manrope, "Noto Sans Devanagari", sans-serif; letter-spacing: -3px; }
+.hero h1 { margin: 25px 0 22px; color: #13243d; font: 700 clamp(42px, 5vw, 66px)/1.12 system-ui, sans-serif; letter-spacing: -3px; }
 .hero h1 span { color: #4674cf; }
 .hero-intro { max-width: 520px; color: #68788e; font-size: 16px; line-height: 1.85; }
 .hero-actions { display: flex; align-items: center; gap: 28px; margin-top: 32px; }
@@ -56,9 +54,9 @@ h1, h2, h3, p { margin-top: 0; }
 .visual-orbit { position: absolute; border: 1px solid #dfe7f1; border-radius: 50%; }
 .orbit-one { width: 330px; height: 330px; }
 .orbit-two { width: 450px; height: 450px; border-style: dashed; border-color: #e4eaf2; }
-.visual-center { z-index: 2; width: 174px; height: 174px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 9px; border: 1px solid #e0e7f0; border-radius: 34px; background: #fff; box-shadow: 0 22px 60px #203c6414; color: #243b5b; font: 700 13px Manrope, sans-serif; }
+.visual-center { z-index: 2; width: 174px; height: 174px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 9px; border: 1px solid #e0e7f0; border-radius: 34px; background: #fff; box-shadow: 0 22px 60px #203c6414; color: #243b5b; font: 700 13px system-ui, sans-serif; }
 .visual-logo { width: 48px; height: 48px; display: grid; place-items: center; border-radius: 15px; background: #315fc2; color: white; font-size: 27px; }
-.visual-center small { color: #8c9aab; font: 700 8px "DM Sans", sans-serif; letter-spacing: 1.3px; }
+.visual-center small { color: #8c9aab; font: 700 8px system-ui, sans-serif; letter-spacing: 1.3px; }
 .visual-node { position: absolute; z-index: 3; width: 94px; height: 94px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 7px; border: 1px solid #e2e9f2; border-radius: 22px; background: #fff; box-shadow: 0 12px 30px #203c640d; }
 .visual-node span { color: #4774c9; font-size: 23px; }
 .visual-node small { color: #64758b; font-size: 10px; font-weight: 600; }
@@ -70,15 +68,15 @@ h1, h2, h3, p { margin-top: 0; }
 .section-wrap { max-width: 1320px; margin: auto; padding-left: 48px; padding-right: 48px; }
 .platform-section { padding-top: 100px; padding-bottom: 110px; }
 .section-heading { display: grid; grid-template-columns: 1fr .7fr; align-items: end; gap: 60px; margin-bottom: 42px; }
-.section-heading h2, .workspace-heading h2, .principles-heading h2 { max-width: 600px; margin: 16px 0 0; color: #172b47; font: 700 clamp(30px, 3.2vw, 43px)/1.2 Manrope, "Noto Sans Devanagari", sans-serif; letter-spacing: -1.6px; }
+.section-heading h2, .workspace-heading h2, .principles-heading h2 { max-width: 600px; margin: 16px 0 0; color: #172b47; font: 700 clamp(30px, 3.2vw, 43px)/1.2 system-ui, sans-serif; letter-spacing: -1.6px; }
 .section-heading > p { max-width: 420px; margin: 0 0 4px; color: #748398; font-size: 14px; line-height: 1.8; }
 .feature-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
 .feature-card { min-height: 250px; position: relative; padding: 25px 22px 28px; border: 1px solid #e5eaf1; border-radius: 13px; background: #fff; transition: border-color .2s ease, transform .2s ease; }
 .feature-card:hover { transform: translateY(-3px); border-color: #cbd8ed; }
 .feature-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 30px; }
 .feature-icon { width: 39px; height: 39px; display: grid; place-items: center; border-radius: 11px; background: #edf3ff; color: #416fc6; font-size: 20px; }
-.feature-index { color: #a5b1c0; font: 600 10px Manrope, sans-serif; letter-spacing: 1px; }
-.feature-card h3 { margin-bottom: 10px; color: #203653; font: 700 16px Manrope, "Noto Sans Devanagari", sans-serif; }
+.feature-index { color: #a5b1c0; font: 600 10px system-ui, sans-serif; letter-spacing: 1px; }
+.feature-card h3 { margin-bottom: 10px; color: #203653; font: 700 16px system-ui, sans-serif; }
 .feature-card p { margin: 0; color: #78879a; font-size: 12px; line-height: 1.8; }
 .card-rule { position: absolute; bottom: 0; left: 22px; width: 32px; height: 2px; background: #6a8bd0; }
 .workspace-section { background: #142641; color: white; }
@@ -93,7 +91,7 @@ h1, h2, h3, p { margin-top: 0; }
 .workspace-card-top { display: flex; justify-content: space-between; align-items: center; }
 .workspace-symbol { width: 38px; height: 38px; display: grid; place-items: center; border: 1px solid #ffffff32; border-radius: 10px; color: #b8d0ff; font-size: 20px; }
 .workspace-tag { color: #91a8c5; font-size: 9px; font-weight: 700; letter-spacing: 1.3px; }
-.workspace-card h3 { margin: 23px 0 8px; color: white; font: 700 19px Manrope, "Noto Sans Devanagari", sans-serif; }
+.workspace-card h3 { margin: 23px 0 8px; color: white; font: 700 19px system-ui, sans-serif; }
 .workspace-card p { max-width: 430px; margin: 0; color: #b8c6d8; font-size: 12px; line-height: 1.8; }
 .workspace-lines { position: absolute; right: 28px; bottom: 25px; display: flex; gap: 5px; opacity: .5; }
 .workspace-lines i { width: 4px; height: 4px; border-radius: 50%; background: #9db9e9; }
@@ -103,8 +101,8 @@ h1, h2, h3, p { margin-top: 0; }
 .principles-heading h2 { max-width: 350px; }
 .principle-list { border-top: 1px solid #e1e8f0; }
 .principle-row { display: grid; grid-template-columns: 42px 1fr 1.25fr 18px; align-items: center; gap: 18px; min-height: 91px; border-bottom: 1px solid #e1e8f0; }
-.principle-number { color: #8295b0; font: 600 10px Manrope, sans-serif; }
-.principle-row h3 { margin: 0; color: #243954; font: 700 14px Manrope, "Noto Sans Devanagari", sans-serif; }
+.principle-number { color: #8295b0; font: 600 10px system-ui, sans-serif; }
+.principle-row h3 { margin: 0; color: #243954; font: 700 14px system-ui, sans-serif; }
 .principle-row p { margin: 0; color: #7a899b; font-size: 11px; line-height: 1.7; }
 .principle-arrow { color: #5279c5; font-size: 15px; }
 .footer { background: #eef2f7; }
