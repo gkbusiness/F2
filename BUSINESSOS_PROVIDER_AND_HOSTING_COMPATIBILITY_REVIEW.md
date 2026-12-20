@@ -30,14 +30,26 @@ GitHub Pages documentation says Pages is not intended or allowed as free hosting
 
 **Decision impact:** The earlier DEC-005 technology note that names GitHub Pages as the initial static frontend host conflicts with the intended production use. Keep React + TypeScript + Vite, Supabase, PostgreSQL and Modular Monolith unchanged. Mark GitHub Pages production hosting as **blocked pending owner decision**; it may only be considered for non-commercial documentation/demo use if consistent with GitHub's current terms. A compliant alternative host must be researched and explicitly approved before production deployment. No alternative is selected in this review.
 
-## 3. Other provider governance
+## 3. Alternative static-host candidate — Cloudflare Pages (not selected)
+
+Official Cloudflare material reviewed:
+- Pages limits: https://developers.cloudflare.com/pages/platform/limits/
+- Self-Serve Subscription Agreement: https://www.cloudflare.com/terms-update/
+- Service-specific terms: https://www.cloudflare.com/service-specific-terms-application-services/
+- Pricing: https://www.cloudflare.com/plans/
+
+The current Pages documentation lists a Free tier with bounded build concurrency/monthly builds, file count and asset-size limits. Cloudflare's Self-Serve Subscription Agreement prohibits processing or collecting personal or business credit-card information on an Internet Property receiving Free Services. Cloudflare's Free Services are also provided without a production SLA and may be modified or discontinued under the agreement.
+
+**Assessment:** Cloudflare Pages may be evaluated only as a static frontend hosting candidate if the BusinessOS payment flow never processes or collects card details on the free-hosted Internet Property, payment is handled on a provider-hosted page, current service terms are rechecked, and the owner accepts the availability/limits. This is not a legal determination, provider selection, account connection or deployment approval. No dynamic backend, secrets, privileged APIs or sensitive customer data should be placed in the static frontend.
+
+## 4. Other provider governance
 
 No payment, email/SMS, AI inference, analytics, file-storage add-on or custom-domain provider is selected. DEC-020 requires purpose, data scope, permission, security, cost, terms and fallback review before any connection. DEC-021 keeps payment provider selection deferred.
 
-## 4. Evidence limitations
+## 5. Evidence limitations
 
 Public documentation is not proof of the user's actual Supabase organization plan, project settings, database version, storage configuration, GitHub account plan, repository visibility, Pages eligibility or billing configuration. Those require inspection of the actual dashboards and owner confirmation.
 
-## 5. No-spend rule
+## 6. No-spend rule
 
 No paid plan, PITR, custom domain, email/SMS service, AI API or hosting subscription is authorized by this review. No card or billing setup should be initiated without explicit owner approval.
