@@ -128,4 +128,4 @@ The Owner has approved the planning decisions recorded through **DEC-024** in `P
 
 These approvals do not approve every technical detail, exact retention period, provider capability, legal interpretation, production SQL, deployed policy, or implementation. Physical database constraints and provider-specific operational capabilities remain subject to technical verification.
 
-No application feature is currently claimed as Functional, Tested or Released. Phase 0 remains open until the closeout checklist and verification register are reviewed against evidence. Phase 1 requires a separate explicit Owner go-ahead.
+No application feature is currently claimed as Functional, Tested or Released solely on the basis of planning approval. Phase 0 is closed for the planning/documentation baseline by Owner instruction; carry-forward technical, provider, legal and implementation gates remain active. Phase 1 is authorized and In Development. Its source mapping and evidence remain limited to the public foundation; see `PHASE1_FOUNDATION_IMPLEMENTATION_PLAN.md` and `PHASE1_FOUNDATION_VERIFICATION_REPORT.md`.
