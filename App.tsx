@@ -36,6 +36,12 @@ const content = {
     footerLine: "A clearer operating layer for modern business.",
     footerNote: "BusinessOS is in active development. Product capabilities will be marked available only after they are implemented and verified.",
     language: "हिन्दी",
+    languageButton: "Change language",
+    discover: "Discover",
+    backTop: "Back to top",
+    footerTagline: "Built with clarity.",
+    pageTitle: "BusinessOS — Run your business with clarity",
+    homeAria: "BusinessOS home",
     skip: "Skip to content",
   },
   hi: {
@@ -73,6 +79,12 @@ const content = {
     footerLine: "आधुनिक बिज़नेस के लिए एक अधिक स्पष्ट संचालन व्यवस्था।",
     footerNote: "BusinessOS अभी विकास के चरण में है। कोई सुविधा तभी उपलब्ध बताई जाएगी जब वह वास्तव में बनकर जाँची जा चुकी हो।",
     language: "English",
+    languageButton: "भाषा बदलें",
+    discover: "जानें",
+    backTop: "ऊपर जाएँ",
+    footerTagline: "स्पष्टता के साथ निर्मित।",
+    pageTitle: "BusinessOS — अपने बिज़नेस को स्पष्टता से चलाएँ",
+    homeAria: "BusinessOS होम",
     skip: "मुख्य सामग्री पर जाएँ",
   },
 } as const;
@@ -85,13 +97,14 @@ export default function App() {
 
   useEffect(() => {
     document.documentElement.lang = locale;
+    document.title = t.pageTitle;
   }, [locale]);
 
   return (
     <div className="site-shell">
       <a className="skip-link" href="#main">{t.skip}</a>
       <header className="topbar">
-        <a className="brand" href="#top" aria-label="BusinessOS home">
+        <a className="brand" href="#top" aria-label={t.homeAria}>
           <span className="brand-mark" aria-hidden="true">B</span>
           <span>Business<span className="brand-light">OS</span></span>
         </a>
@@ -101,10 +114,10 @@ export default function App() {
           <a href="#principles">{t.nav[2]}</a>
         </nav>
         <div className="top-actions">
-          <button className="language-button" onClick={() => setLocale(locale === "en" ? "hi" : "en")} aria-label="Change language">
+          <button className="language-button" onClick={() => setLocale(locale === "en" ? "hi" : "en")} aria-label={t.languageButton}>
             <span className="language-dot" /> {t.language}
           </button>
-          <a className="header-link" href="#platform">Discover <span aria-hidden="true">↗</span></a>
+          <a className="header-link" href="#platform">{t.discover} <span aria-hidden="true">↗</span></a>
         </div>
       </header>
 
@@ -188,9 +201,9 @@ export default function App() {
         <div className="footer-main">
           <a className="brand footer-brand" href="#top"><span className="brand-mark">B</span><span>Business<span className="brand-light">OS</span></span></a>
           <p>{t.footerLine}</p>
-          <a className="back-top" href="#top">Back to top ↑</a>
+          <a className="back-top" href="#top">{t.backTop} ↑</a>
         </div>
-        <div className="footer-bottom"><span>© 2026 BusinessOS</span><span>{t.footerNote}</span><span>Built with clarity.</span></div>
+        <div className="footer-bottom"><span>© 2026 BusinessOS</span><span>{t.footerNote}</span><span>{t.footerTagline}</span></div>
       </footer>
 
       <nav className="mobile-nav" aria-label="Mobile navigation">
