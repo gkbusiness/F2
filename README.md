@@ -1,78 +1,63 @@
-# BusinessOS — Clean Foundation / Phase 0
+# BusinessOS — Phase 0 Product Foundation
 
 **Product:** BusinessOS  
-**Phase:** 0 — Product Architecture and Requirements Vault  
+**Phase:** 0 — Product Architecture, Requirements & Governance  
 **Baseline date:** 20 December 2026  
-**Status:** Phase 0 planning and review in progress. The proposed technology stack has been approved; the full Phase 0 baseline is not yet approved. No application code or production integrations are claimed as implemented.
+**Current status:** Planning baseline and decision register updated; closeout verification remains in progress.
 
-## Purpose
+BusinessOS is an integrated business operating system and digital business platform. India is the initial market, with Hindi and English as primary languages. The founder-operated digital-services business and customer-operated workspaces are separate operating contexts with separate permissions and data boundaries.
 
-BusinessOS is an integrated business operating system and digital business platform. The initial market is India, with Hindi and English as primary languages. The product is intended to support two separate operating contexts:
+## Approved technology baseline
 
-1. The founder-operated digital-services business.
-2. Separate customer-operated business workspaces, with permission-controlled staff access.
+- Frontend: React + TypeScript + Vite
+- Backend: Supabase
+- Database: PostgreSQL
+- Initial static frontend hosting: GitHub Pages
+- Architecture: Modular Monolith
 
-These contexts must remain logically and securely separated.
+GitHub Pages serves the static frontend only; it is not the backend or database host. Provider capabilities, deployment behavior and costs must be verified before implementation.
 
 ## Phase 0 documents
 
-### Product architecture and governance
+### Product and delivery
+- `PRODUCT_ARCHITECTURE.md`
+- `REQUIREMENTS_VAULT.md`
+- `DESIGN_MOTION_SYSTEM.md`
+- `DELIVERY_DEPLOYMENT_STRATEGY.md`
+- `IMPLEMENTATION_ROADMAP.md`
 
-- [`PRODUCT_ARCHITECTURE.md`](PRODUCT_ARCHITECTURE.md) — product boundaries, modules, and architecture.
-- [`REQUIREMENTS_VAULT.md`](REQUIREMENTS_VAULT.md) — traceable feature inventory and status rules.
-- [`PHASE0_DECISION_REGISTER.md`](PHASE0_DECISION_REGISTER.md) — decisions, approvals, and open items.
-- [`IMPLEMENTATION_ROADMAP.md`](IMPLEMENTATION_ROADMAP.md) — phased plan and acceptance gates.
+### Security and data
+- `DATA_SECURITY_ARCHITECTURE.md`
+- `BUSINESSOS_DATABASE_BLUEPRINT.md`
+- `BUSINESSOS_PERMISSION_MATRIX.md`
+- `BUSINESSOS_DATABASE_ERD.md`
+- `BUSINESSOS_DATABASE_SCHEMA_DICTIONARY.md`
+- `BUSINESSOS_RLS_POLICY_MATRIX.md`
+- `BUSINESSOS_DATA_LIFECYCLE_AND_MIGRATION_PLAN.md`
 
-### Database, permissions, and security
+### Governance and closeout
+- `PHASE0_DECISION_REGISTER.md`
+- `PHASE0_DECISION_REGISTER_UPDATE.md`
+- `PHASE0_CLOSEOUT_CHECKLIST.md`
+- `PHASE0_OPEN_VERIFICATION_REGISTER.md`
+- `PHASE0_AUDIT_FINDINGS.md`
 
-- [`DATA_SECURITY_ARCHITECTURE.md`](DATA_SECURITY_ARCHITECTURE.md) — initial relational model and security principles.
-- [`BUSINESSOS_DATABASE_BLUEPRINT.md`](BUSINESSOS_DATABASE_BLUEPRINT.md) — logical database entities and design notes.
-- [`BUSINESSOS_DATABASE_ERD.md`](BUSINESSOS_DATABASE_ERD.md) — logical entity relationship diagrams.
-- [`BUSINESSOS_DATABASE_SCHEMA_DICTIONARY.md`](BUSINESSOS_DATABASE_SCHEMA_DICTIONARY.md) — logical table and field inventory.
-- [`BUSINESSOS_PERMISSION_MATRIX.md`](BUSINESSOS_PERMISSION_MATRIX.md) — roles, permission keys, and scope boundaries.
-- [`BUSINESSOS_RLS_POLICY_MATRIX.md`](BUSINESSOS_RLS_POLICY_MATRIX.md) — intended row-level security behavior and negative tests.
-- [`BUSINESSOS_DATA_LIFECYCLE_AND_MIGRATION_PLAN.md`](BUSINESSOS_DATA_LIFECYCLE_AND_MIGRATION_PLAN.md) — retention, backup, recovery, and migration planning.
+## Non-negotiable rules
 
-### Design and delivery
+1. Product name remains exactly **BusinessOS**.
+2. Absolutely no sidebar on desktop or mobile.
+3. Founder business and customer workspaces remain separate.
+4. Enforce role permissions and tenant isolation server-side and in database policies.
+5. Free/open-source-first. No paid services, APIs, subscriptions or spending without explicit approval.
+6. No fake functionality, metrics, testimonials, prices, achievements or success claims.
+7. The Experience Center target of 25,000+ curated combinations is a future target, not a current achievement.
+8. Preserve working functionality if an existing application codebase is later supplied.
+9. Root-only delivery packaging remains required; do not silently weaken security or platform requirements to satisfy it.
 
-- [`DESIGN_MOTION_SYSTEM.md`](DESIGN_MOTION_SYSTEM.md) — original design system and centralized motion standards.
-- [`DELIVERY_DEPLOYMENT_STRATEGY.md`](DELIVERY_DEPLOYMENT_STRATEGY.md) — root-only repository and deployment plan.
+## Truthfulness and implementation status
 
-## Approved technology decision
+These documents are planning artifacts. They do not mean an application, authentication, database, RLS policies, backups, payments, AI, notifications, uploads or deployment have been implemented or tested. Feature statuses must follow the Requirements Vault and require evidence.
 
-The following technology decision was approved by the Owner on 20 December 2026:
+## Phase 0 exit gate
 
-- **Frontend:** React + TypeScript + Vite
-- **Backend:** Supabase
-- **Database:** PostgreSQL
-- **Initial static frontend hosting:** GitHub Pages
-- **Architecture style:** Modular Monolith
-
-This approval applies to the technology choice only. It does not approve the complete Phase 0 architecture or authorize Phase 1 implementation. Provider limits, backend deployment, storage, security policies, and costs must still be validated before implementation.
-
-## Important truthfulness rule
-
-This repository currently contains planning documents. It is not a functioning BusinessOS application. Authentication, database operations, payments, AI, notifications, file uploads, analytics, and production integrations are not implemented or tested by these documents. GitHub Pages serves the static documentation site; it does not itself provide the BusinessOS backend.
-
-## Non-negotiable product rules
-
-1. Official product name is exactly **BusinessOS**.
-2. No sidebar anywhere: no desktop sidebar, mobile drawer sidebar, hidden sidebar, or collapsible sidebar.
-3. Desktop navigation uses horizontal top navigation and contextual menus. Mobile uses a responsive top area and adaptive bottom navigation where appropriate.
-4. No invented customers, testimonials, achievements, prices, performance metrics, or demo counts.
-5. No fake payment, login, order, AI, database, upload, notification, or approval success.
-6. Customer data must be tenant-isolated and protected by database policies, not just frontend checks.
-7. Owner, Super Admin, Admin, customer, and staff experiences must remain distinct and permission-controlled.
-8. Free/open-source-first. No paid provider, paid API, or recurring subscription without explicit approval.
-9. All delivered repository files must be at repository root. No nested directories in delivery ZIPs.
-10. Inspect actual repository contents before modifying an existing repository. Preserve working functionality when an application codebase is introduced.
-
-## Review and approval process
-
-1. Review every Phase 0 document and resolve open decisions.
-2. Confirm entity ownership, founder-business separation, tenant model, role boundaries, and RLS policy design.
-3. Approve data retention, backup/recovery expectations, storage approach, and deployment constraints.
-4. Update the Decision Register and Requirements Vault with evidence and approval status.
-5. Begin Phase 1 only after the complete Phase 0 baseline receives explicit Owner approval.
-
-**Current gate:** Technology stack approved; remaining Phase 0 review and Owner approvals are pending.
+Phase 0 is not closed until the closeout checklist is reviewed, contradictory document headers/statuses are reconciled, requirements and dependencies are reviewed, and open verification items are recorded. Phase 1 requires a separate explicit Owner go-ahead.
