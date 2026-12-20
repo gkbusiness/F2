@@ -25,11 +25,12 @@
 | VERIFY-017 | Data export/deletion | Implemented tenant-scoped workflows and tests | **Not implemented** |
 | VERIFY-018 | Storage backup/restore | File-object backup process and restore test | **Not implemented** |
 | VERIFY-019 | Draft PR review | Owner review and merge decision | **Open:** draft PR #1, not merged |
-| VERIFY-020 | Phase 0 formal closeout | Owner review of master readiness report and explicit acceptance | **Pending** |
+| VERIFY-020 | Phase 0 formal closeout | Owner review of master readiness report and explicit acceptance | **Pending:** user authorized completion work; final evidence-pack acceptance is still distinct |
+| VERIFY-021 | Alternative static frontend host | Current terms, free-tier limits, payment-flow boundary and owner decision | **Partially researched:** Cloudflare Pages candidate documented; not selected, connected or deployed |
 
 ## Notes
 - “Verified” applies only to the evidence stated; it does not imply application functionality.
 - Supabase Free does not include automatic database backups; manual export is required if remaining on Free. Storage objects need a separate recovery plan.
-- GitHub Pages production hosting for the intended commercial SaaS is blocked pending a compliant alternative decision.
+- GitHub Pages production hosting for the intended commercial SaaS is blocked pending a compliant alternative decision. Cloudflare Pages has been researched as a candidate only; its free-service terms restrict card-data processing/collection on the hosted Internet Property, and it has not been selected.
 - No paid service, provider, legal commitment or deployment has been approved.
 - Do not add real customer data until access controls, privacy and recovery safeguards are implemented and tested.
