@@ -10,6 +10,7 @@ BusinessOS is an integrated business operating system and digital business platf
 ## Current status and quick links
 - [Phase 0 final closeout decision](PHASE0_FINAL_CLOSEOUT_DECISION.md)
 - [Phase 1 foundation implementation plan](PHASE1_FOUNDATION_IMPLEMENTATION_PLAN.md)
+- [Phase 1 foundation verification report](PHASE1_FOUNDATION_VERIFICATION_REPORT.md)
 - [Phase 1 source: App.tsx](App.tsx)
 - [Phase 1 styles: styles.css](styles.css)
 
@@ -81,5 +82,5 @@ BusinessOS is an integrated business operating system and digital business platf
 ## Truthfulness and implementation status
 These documents are planning artifacts. They do not mean an application, authentication, database, RLS policies, backups, payments, AI, notifications, uploads or deployment have been implemented or tested. Feature statuses must follow the Requirements Vault and require evidence.
 
-## Phase 0 exit gate
-Phase 0 remains OPEN until the Owner reviews the master readiness report, confirms remaining decisions and explicitly accepts closeout. Phase 1 requires a separate explicit Owner go-ahead.
+## Phase 0 closeout and Phase 1 authorization
+Phase 0 is CLOSED for the planning/documentation baseline by Owner instruction; the carry-forward technical, provider, legal and implementation gates listed in the closeout decision remain active. Phase 1 is authorized and In Development. This does not declare production readiness or authorize paid services, production deployment, live customer data, production SQL/RLS, authentication or payment processing.
