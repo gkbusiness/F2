@@ -140,7 +140,7 @@ const copy = {
     ownerTag: "01 / ओनर",
     customerTag: "02 / ग्राहक",
     staffTag: "03 / स्टाफ"
-  }
+  },
 } as const;
 
 type Locale = keyof typeof copy;
