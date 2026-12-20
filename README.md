@@ -41,6 +41,8 @@ BusinessOS is an integrated business operating system and digital business platf
 - [49-table crosswalk](BUSINESSOS_TABLE_LEVEL_CROSSWALK.md)
 - [Table-level RLS design baseline](BUSINESSOS_TABLE_LEVEL_RLS_DESIGN.md)
 - [13-role permission-family baseline](BUSINESSOS_ROLE_PERMISSION_ASSIGNMENT_BASELINE.md)
+- [Role × atomic permission assignment matrix](BUSINESSOS_ROLE_ATOMIC_PERMISSION_MATRIX.md)
+- [Physical schema strategy and constraints](BUSINESSOS_PHYSICAL_SCHEMA_DECISION.md)
 - [Database and authorization deep audit](BUSINESSOS_PHASE0_DATABASE_AUTHORIZATION_DEEP_AUDIT.md)
 - [Data lifecycle, backup and migration plan](BUSINESSOS_DATA_LIFECYCLE_AND_MIGRATION_PLAN.md)
 
