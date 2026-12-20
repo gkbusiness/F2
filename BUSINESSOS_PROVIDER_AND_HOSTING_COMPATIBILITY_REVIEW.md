@@ -28,7 +28,7 @@ Official GitHub documentation reviewed:
 
 GitHub Pages documentation says Pages is not intended or allowed as free hosting for an online business, e-commerce site, or a website primarily directed at facilitating commercial transactions or commercial SaaS. BusinessOS is intended as a commercial business platform/SaaS and may facilitate orders/payments.
 
-**Decision impact:** The earlier DEC-005 technology note that names GitHub Pages as the initial static frontend host conflicts with the intended production use. Keep React + TypeScript + Vite, Supabase, PostgreSQL and Modular Monolith unchanged. Mark GitHub Pages production hosting as **blocked pending owner decision**; it may only be considered for non-commercial documentation/demo use if consistent with GitHub's current terms. A compliant alternative host must be researched and explicitly approved before production deployment. Cloudflare is not selected. Netlify Free is also a candidate only; no alternative is selected in this review.
+**Decision impact:** The earlier DEC-005 technology note that names GitHub Pages as the initial static frontend host conflicts with the intended production use. Keep React + TypeScript + Vite, Supabase, PostgreSQL and Modular Monolith unchanged. Mark GitHub Pages production hosting as **blocked pending owner decision**; it may only be considered for non-commercial documentation/demo use if consistent with GitHub's current terms. A compliant alternative host must be reviewed before deployment. Netlify Free is selected as the target for the Phase 1 static public frontend only, subject to account eligibility and connection. Cloudflare is not selected. This target choice does not approve paid upgrades or imply a live deployment.
 
 ## 3. Alternative static-host candidate — Cloudflare Pages (not selected)
 
@@ -42,7 +42,7 @@ The current Pages documentation lists a Free tier with bounded build concurrency
 
 **Assessment:** Cloudflare Pages may be evaluated only as a static frontend hosting candidate if the BusinessOS payment flow never processes or collects card details on the free-hosted Internet Property, payment is handled on a provider-hosted page, current service terms are rechecked, and the owner accepts the availability/limits. This is not a legal determination, provider selection, account connection or deployment approval. No dynamic backend, secrets, privileged APIs or sensitive customer data should be placed in the static frontend.
 
-## 4. Alternative static frontend candidate — Netlify Free (candidate; not selected)
+## 4. Selected Phase 1 static frontend target — Netlify Free
 
 Official Netlify documentation reviewed:
 - Pricing and credits: https://www.netlify.com/pricing/
