@@ -15,6 +15,7 @@
 - All in-page anchor links resolve to existing IDs; no duplicate IDs were detected.
 - Selected muted-text color pairs were checked against their authored light/dark surfaces (e.g. 5.01:1 on the main light surface and 4.93:1 in the footer). This is a targeted source-level contrast check, not a full WCAG audit.
 - Page metadata includes a concise description, Open Graph/Twitter preview metadata and an inline SVG favicon.
+- Added a dependency-free `verify-foundation.mjs` source-check script and `npm run verify:source` command; execution of the committed script remains pending in a network-enabled checkout.
 - Desktop navigation is horizontal; mobile navigation is a fixed bottom bar.
 - No sidebar component or sidebar navigation is present in the inspected application source.
 - Founder workspace and customer workspace are represented as separate product contexts.
@@ -36,6 +37,7 @@
 | Browser/keyboard/responsive tests | Not run | Runtime preview unavailable. |
 | Android device verification | Not run | Requires a running preview on a device/browser. |
 | GitHub Actions CI | Not configured / no runs | No workflow runs are associated with the current Phase 1 PR head. |
+| Dependency-free source verification script | Added; execution pending | `verify-foundation.mjs` checks translations, anchors, IDs, navigation, accessibility hooks and metadata without installing packages. |
 
 ## Required next gates
 
