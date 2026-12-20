@@ -2,8 +2,8 @@
 
 **Audit date:** 20 December 2026  
 **Repository reviewed:** `gkbusiness/F2`, branch `main`  
-**Audit mode:** Read-only review of retrieved root-level documents  
-**Result:** Alignment corrections prepared; not committed to GitHub. Phase 0 remains open.
+**Audit mode:** Read-only review of retrieved root-level documents, followed by documentation commits on the review branch  
+**Result:** Five-file alignment pack was manually uploaded earlier; four database deep-dive documents and README index were subsequently committed and verified on `phase0-documentation-alignment`. Phase 0 remains open.
 
 ## 1. Confirmed baseline
 
@@ -65,3 +65,22 @@ Individual files were fetched from `main`, but a complete current root listing a
 7. Obtain separate explicit Owner approval before Phase 1 implementation.
 
 **Conclusion:** Documentation alignment work is prepared but not applied. Phase 0 is not closed. Phase 1 is not authorized by this audit.
+
+
+## 4. Subsequent deep-dive pack (verified on review branch)
+
+The following planning documents were added after the initial alignment pack:
+- `BUSINESSOS_TABLE_LEVEL_CROSSWALK.md` — 49 schema tables mapped to logical ownership and authorization family.
+- `BUSINESSOS_TABLE_LEVEL_RLS_DESIGN.md` — table-family CRUD predicate baseline and test requirements.
+- `BUSINESSOS_ROLE_PERMISSION_ASSIGNMENT_BASELINE.md` — 13-role permission-family baseline and unresolved atomic assignment work.
+- `BUSINESSOS_PHASE0_DATABASE_AUTHORIZATION_DEEP_AUDIT.md` — eight blocking database/authorization findings.
+
+README index was updated. The temporary GitHub write-access check file was removed after successful create/read/delete verification. These changes are on the review branch only; `main` was not changed.
+
+## 5. Remaining limitations
+
+- The crosswalk is a logical design worksheet, not proof of SQL constraints.
+- The RLS document is not executable SQL and no RLS tests were run.
+- The role baseline is not a completed role × atomic-permission matrix.
+- Repository-wide inventory, complete requirements traceability and technical/provider/legal verification remain open.
+- No Phase 1 implementation or deployment has begun.
