@@ -2,65 +2,61 @@
 
 **Version:** 3.0  
 **Date:** 20 December 2026  
-**Status:** Planning baseline; Phase 0 closeout remains in progress.
+**Status:** Approved planning baseline, except items explicitly marked Deferred or Verification Required.  
+**Important:** Approval here is for planning/design only. It is not evidence of implementation, testing, deployment, legal review, or permission to incur costs.
 
-Approvals in this register are planning decisions only. They do not prove implementation, authorize Phase 1, permit spending, select paid providers, create legal commitments, or override explicit non-negotiable requirements.
+## Status vocabulary
+- **Approved:** Accepted as a planning baseline.
+- **Deferred:** Intentionally postponed.
+- **Verification Required:** Decision depends on evidence that is not yet available.
+- **Superseded:** Replaced by a later recorded decision.
 
 ## Decision log
 
-| ID | Decision | Status | Approved baseline / boundary |
-|---|---|---|---|
-| DEC-001 | Product identity | APPROVED | Official name exactly BusinessOS; independent brand. |
-| DEC-002 | Navigation | APPROVED | Absolutely no sidebar on desktop or mobile. Desktop horizontal/contextual navigation; responsive mobile navigation. |
-| DEC-003 | Architecture style | APPROVED | Modular Monolith initially; avoid premature microservices. |
-| DEC-004 | Frontend stack | APPROVED | React + TypeScript + Vite. |
-| DEC-005 | Backend and database | APPROVED | Supabase + PostgreSQL; verify provider limits and security configuration. |
-| DEC-006 | Initial hosting | APPROVED | GitHub Pages for static frontend only, not backend/database. |
-| DEC-007 | Repository delivery | APPROVED | Delivered files and ZIP contents directly at root; no nested delivery folders. Platform-required layouts must be discussed, not silently introduced. |
-| DEC-008 | Initial languages | APPROVED | Hindi and English. |
-| DEC-009 | Tenant and membership model | APPROVED | One account may belong to multiple customer workspaces through separate memberships and workspace-scoped roles. No cross-workspace access by default. |
-| DEC-010 | Invitations and account recovery | APPROVED | Workspace-scoped invitations, expiry/revocation, secure registered-email recovery, no admin password access, membership removal revokes access. |
-| DEC-011 | Data retention and deletion | APPROVED | Lifecycle planning baseline subject to applicable law and verified provider backup-retention behavior; exact periods remain pending. |
-| DEC-012 | Backup and disaster recovery | APPROVED | Plan regular backups, restore testing, documented recovery and restricted/encrypted access; verify provider capabilities and plan limits. |
-| DEC-013 | Data export and portability | APPROVED | Authorized, tenant-scoped workspace export; suitable formats such as CSV/JSON; export events audited. |
-| DEC-014 | Security incident response | APPROVED | Identify/report incidents, secure affected accounts/sessions, revoke compromised access as needed, preserve evidence, notify affected users as appropriate, review recovery/prevention. |
-| DEC-015 | Monitoring and audit | APPROVED | Monitor health/errors and suspicious activity; audit important administrative/security events; restrict log access and define retention before implementation. |
-| DEC-016 | Accessibility and localization | APPROVED | Accessible keyboard/touch use, readable contrast, semantic structure and assistive technology; Hindi and English support. Validate in tests. |
-| DEC-017 | Configuration and secrets | APPROVED | Separate environments; secrets out of source control/browser bundles; least privilege and rotation/revocation; never expose Supabase service-role credentials in frontend. |
-| DEC-018 | Quality and verification gates | APPROVED | Documented functional, security, tenant-isolation, responsive, accessibility and regression tests required before feature status advances. |
-| DEC-019 | Deployment, rollback and release control | APPROVED | Controlled deployments, pre-release checks, versioned changes and rollback/recovery plan. GitHub Pages hosts static frontend only. |
-| DEC-020 | Third-party integration governance | APPROVED | Document purpose, data scope, permissions, security, cost/terms and fallback. No paid integration or external data sharing without explicit approval. |
-| DEC-021 | Payment provider selection | DEFERRED | No provider selected. Decide in billing phase after security, fees, eligibility, compliance and integration review. |
-| DEC-022 | Founder-business scope | APPROVED | Model founder-operated digital-services business as a distinct `founder_business` scope, separate from platform-wide records and customer tenants. Physical schema strategy remains a later technical design choice. |
-| DEC-023 | Initial tenant role model | APPROVED | Initial planning uses predefined, governed tenant roles only. Custom tenant role creation is deferred until permission composition, audit and escalation controls are designed. Platform roles remain separate. |
-| DEC-024 | Customer contact sharing | APPROVED | Contacts are isolated by workspace/scope by default. No automatic cross-tenant or founder-to-tenant sharing. Future sharing requires explicit product design, authorization, consent/privacy review and audit. |
+| ID | Decision | Approved baseline / status |
+|---|---|---|
+| DEC-001 | Product name | **BusinessOS** exactly; independent product brand. Approved. |
+| DEC-002 | Navigation | No sidebar at any breakpoint, including drawers/collapsible sidebars. Desktop horizontal/contextual navigation; responsive mobile top/adaptive bottom navigation. Approved. |
+| DEC-003 | Architecture | Modular Monolith initially; avoid premature microservices. Approved. |
+| DEC-004 | Frontend | React + TypeScript + Vite. Approved. |
+| DEC-005 | Backend/database | Supabase + PostgreSQL. Approved. |
+| DEC-006 | Initial hosting | GitHub Pages for static frontend only; backend/database hosted separately. Approved. |
+| DEC-007 | Repository delivery | Delivered source/config/docs/SQL files directly in repository root; ZIP contents also root-level. Approved. |
+| DEC-008 | Languages | Hindi and English baseline. Approved. |
+| DEC-009 | Tenant membership | One account may belong to multiple customer workspaces; each membership has independent status and role grants. Approved. |
+| DEC-010 | Invitations and recovery | Workspace-specific secure invitations and account recovery; pending invitations grant no access; admins never see passwords; membership removal revokes workspace access. Approved. |
+| DEC-011 | Retention/deletion | Lifecycle baseline approved; exact retention periods remain TBD pending legal/provider verification. |
+| DEC-012 | Backup/disaster recovery | Backup, restore testing, documented recovery and restricted encrypted access are required; actual capabilities/plan limits must be verified before commitments. Approved. |
+| DEC-013 | Data export/portability | Authorized tenant-scoped CSV/JSON export with audit record. Approved. |
+| DEC-014 | Incident response | Identify/report incidents, secure affected accounts/sessions, revoke compromised access where needed, preserve evidence, notify affected users as appropriate, and review recovery/prevention. Approved. |
+| DEC-015 | Monitoring/audit | Monitor health/errors/suspicious activity; audit security/admin events; restrict logs and define retention before implementation. Approved. |
+| DEC-016 | Accessibility/localization | Accessible keyboard/touch interaction, readable contrast, semantic structure and assistive technology; Hindi/English. Approved. |
+| DEC-017 | Configuration/secrets | Separate environments; keep secrets out of source control/client bundles; least privilege; rotation/revocation; never expose Supabase service-role key in frontend. Approved. |
+| DEC-018 | Quality gates | Documented functional, security, tenant-isolation, responsive, accessibility and regression tests before status advancement. Approved. |
+| DEC-019 | Deployment/rollback | Controlled deployment, checks, versioning and rollback; GitHub Pages serves static frontend only. Approved. |
+| DEC-020 | Third-party integrations | Document purpose, data scope, permissions, security, cost, terms and fallback; no paid integration or external data sharing without explicit approval. Approved. |
+| DEC-021 | Payment provider | Deferred; no provider selected until billing phase review. |
+| DEC-022 | Founder-business scope | Separate logical `founder_business` scope, distinct from platform-wide records and customer tenants. Physical schema strategy remains a technical design choice. Approved. |
+| DEC-023 | Initial tenant roles | Predefined governed tenant roles only; custom tenant role creation deferred. Platform roles remain separate. Approved. |
+| DEC-024 | Contact sharing | Contacts isolated by workspace/scope by default; no automatic cross-tenant or founder-to-tenant sharing. Future sharing requires explicit authorization, consent/privacy review, revocation and audit. Approved. |
 
-## Non-negotiable boundaries
+## Phase 0 constraints
+- Free/open-source-first. No paid service, API, subscription, or infrastructure spend without explicit approval.
+- No fake functionality, data, metrics, testimonials, achievements, or success claims.
+- No implementation status may be claimed without evidence.
+- Owner, platform administration, founder-business staff, tenant roles and customer access remain distinct.
+- Tenant isolation must be enforced server-side and at database level.
+- Preserve existing working features if application code is later supplied.
+- Do not create production SQL until the physical scope model and relationship constraints are documented and reviewed.
 
-- Keep the founder-operated digital-services business separate from customer-operated workspaces.
-- Keep Owner, Super Admin, Admin, Manager, Sales Staff, Project Manager, Developer, Designer, Support Staff, Finance Staff and Customer permissions distinct and scope-limited.
-- Enforce authorization server-side and through database policies; frontend visibility is not authorization.
-- Tenant isolation and cross-tenant denial are mandatory.
-- Free/open-source-first. No paid APIs, subscriptions, provider plans or infrastructure spending without explicit approval.
-- No fabricated customers, testimonials, prices, metrics, achievements or demo counts.
-- The Experience Center target of 25,000+ curated combinations is future-only.
-- Never claim authentication, payments, database actions, AI, notifications, uploads, backups, RLS or deployment are functional/tested without evidence.
-- Preserve working functionality if an application codebase is supplied.
+## Phase 0 exit gate
+Phase 0 remains **OPEN** until:
+1. Repository inventory and document links are verified.
+2. Requirements Vault and module boundaries are reviewed.
+3. Corrected ERD, schema dictionary, permission matrix and RLS matrix agree.
+4. Founder-business, platform and tenant scope ownership is explicit.
+5. Tenant-aware relationship integrity is specified.
+6. Backup, retention, privacy and deployment facts are verified or explicitly left as pre-production gates.
+7. Owner explicitly approves Phase 1 after reviewing the closeout evidence.
 
-## Open verification items
-
-1. Verify Supabase plan-specific backup, restore, logging, storage and retention capabilities.
-2. Define RPO/RTO only after realistic capability and cost are known.
-3. Review applicable privacy, consumer, tax, accounting and other legal requirements before launch.
-4. Select storage, email/SMS, payment, AI, analytics and other providers only in the relevant phase and with explicit approval where required.
-5. Verify GitHub Pages workflow, Vite base path, route refresh behavior and deployment status.
-6. Finalize physical founder-business data model, composite scope/tenant constraints, indexes and migrations.
-7. Implement and test actual RLS and negative cross-tenant/role-escalation cases before real customer data is used.
-
-## Status vocabulary
-
-Use only: Planned, Designed, In Development, Functional, Tested, Approved, Released, Deprecated. Approved planning decisions do not make features Functional, Tested or Released.
-
-## Approval boundary
-
-Delegated Owner approval covers reasonable, non-conflicting Phase 0 planning baselines through DEC-024. It does **not** authorize Phase 1 implementation, paid services, spending, legal commitments, production data use, or changes to non-negotiable requirements. Phase 1 requires a separate explicit Owner go-ahead after Phase 0 closeout.
+**This register does not claim that Phase 0 is complete or authorize production deployment.**
