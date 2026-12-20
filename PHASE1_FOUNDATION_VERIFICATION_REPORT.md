@@ -9,6 +9,8 @@
 - Root-level React + TypeScript + Vite source/configuration files are present.
 - Public landing experience contains English and Hindi copy.
 - Language toggle updates the document language and localized page title.
+- Remaining navigation landmarks, workspace role labels and illustration labels are localized.
+- Page metadata includes a concise description, Open Graph/Twitter preview metadata and an inline SVG favicon.
 - Desktop navigation is horizontal; mobile navigation is a fixed bottom bar.
 - No sidebar component or sidebar navigation is present in the inspected application source.
 - Founder workspace and customer workspace are represented as separate product contexts.
@@ -24,7 +26,7 @@
 | GitHub branch/PR state | Passed | PR #1 and #2 are open, draft, not merged; both currently report mergeable. |
 | Root-only source layout | Passed by repository inspection | Source and configuration files are at repository root. |
 | External font dependency scan | Passed | `styles.css` contains no `@import` font request. |
-| npm dependency installation | Blocked | npm registry request timed out in the available runtime. |
+| npm dependency installation | Blocked | Direct npm registry request failed with DNS resolution error `EAI_AGAIN`; GitHub clone also failed because `github.com` could not be resolved. |
 | TypeScript typecheck | Not run | Dependencies and React/Vite type declarations could not be installed. |
 | Vite production build | Not run | Dependencies unavailable. |
 | Browser/keyboard/responsive tests | Not run | Runtime preview unavailable. |
@@ -37,6 +39,7 @@
 3. Run browser checks at mobile, tablet and desktop widths, including keyboard navigation and no-horizontal-overflow checks.
 4. Verify the mobile bottom navigation on an Android browser.
 5. Keep hosting selection and deployment blocked until the provider-policy review is complete and the owner explicitly approves deployment.
+6. Review Cloudflare Pages/Workers current service limits and Free-plan conditions for this specific commercial use before choosing it; current docs describe build quotas and static asset limits but do not constitute approval of this use case.
 
 ## Truthful status
 
