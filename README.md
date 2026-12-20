@@ -33,6 +33,7 @@ BusinessOS is an integrated business operating system and digital business platf
 ## Phase 1 foundation files
 - `package.json`, `index.html`, `main.tsx`, `App.tsx`, `styles.css`, `vite.config.ts`, `tsconfig.json`, `.gitignore`.
 - Root-only source layout is intentional; do not create a nested `src/` folder without an explicit requirements change.
+- Source-only checks (no package install needed): `node verify-foundation.mjs` or `npm run verify:source`.
 - Local setup: `npm install`, then `npm run typecheck`, `npm run build`, `npm run dev`.
 - Build and browser tests are not yet evidenced. No backend, authentication, live forms or production deployment is included.
 
