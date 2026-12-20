@@ -48,7 +48,7 @@ check(/prefers-reduced-motion:\s*reduce/.test(css), "reduced-motion support");
 check(/:focus-visible/.test(css), "visible keyboard focus");
 check(/name="description"/.test(html) && /property="og:title"/.test(html), "page metadata");
 check(/data:image\/svg\+xml/.test(html), "inline SVG favicon");
-check(main.includes('from "./App"') && main.includes('from "./styles.css"'), "React entry imports");
+check(main.includes('from "./App"') && main.includes('import "./styles.css"'), "React entry imports");
 check(pkg.scripts?.typecheck && pkg.scripts?.build, "typecheck and build scripts");
 
 if (failures.length) {
