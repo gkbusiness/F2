@@ -1,3 +1,9 @@
+# Hosting decision update — 20 December 2026
+
+The earlier GitHub-only hosting constraint below is retained as decision history, but it was superseded by the owner's later explicit approval of **GitHub as source control + Cloudflare Workers as application host + Supabase as planned backend**. Netlify remains excluded. GitHub Pages remains excluded for the commercial SaaS use case. Current implementation and release gates are tracked in `DEPLOYMENT_GUIDE.md`.
+
+---
+
 # BusinessOS — GitHub-Only Deployment Constraint
 
 **Recorded:** 20 December 2026  
