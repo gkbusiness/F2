@@ -1,36 +1,48 @@
 # BusinessOS — Phase 0 Closeout Checklist
 
-**Purpose:** Verify that the planning foundation is coherent before Phase 1 is considered.  
-**Current state:** Documentation baseline prepared; closeout verification still required.
+**Review date:** 20 December 2026  
+**Branch reviewed:** `phase0-documentation-alignment`  
+**Status:** Documentation review updated; Phase 0 remains OPEN.
+
+Legend: [x] verified in current branch documentation/repository listing; [~] documented but external evidence/owner decision remains; [ ] not implemented or not evidenced.
 
 ## Product and governance
-- [ ] Confirm the current repository root contains the latest README and all approved Phase 0 documents.
-- [ ] Confirm no conflicting older requirement overrides the latest unified master prompt.
-- [ ] Confirm Owner, Super Admin, Admin, Staff and Customer responsibilities remain distinct.
-- [ ] Confirm the founder's internal service-business environment is separate from customer tenant workspaces.
-- [ ] Confirm the no-sidebar rule is consistently reflected across all design documents.
+- [x] Product name and core purpose are consistently BusinessOS.
+- [x] Founder-operated business and customer tenant workspaces are separate logical contexts.
+- [x] Role namespaces and owner/admin/staff/customer boundaries are documented.
+- [x] No-sidebar rule is recorded as a non-negotiable requirement.
+- [x] DEC-001 through DEC-024 are recorded with DEC-021 deferred.
+- [x] Requirements Vault status vocabulary and no-fake-functionality rules are documented.
+- [~] Full detailed child requirements for every reserved module ID are not yet decomposed; see Requirements Traceability Matrix.
 
 ## Architecture and data
-- [ ] Confirm React + TypeScript + Vite, Supabase, PostgreSQL, GitHub Pages and Modular Monolith are consistently recorded.
-- [ ] Confirm GitHub Pages is described as static frontend hosting only.
-- [ ] Confirm tenant_id and workspace membership boundaries are defined consistently.
-- [ ] Confirm one account may belong to multiple workspaces with separate memberships and permissions.
-- [ ] Confirm database entities, schema dictionary, ERD and RLS matrix agree.
-- [ ] Confirm no production SQL/RLS is claimed as deployed unless actually deployed and tested.
+- [x] React + TypeScript + Vite, Supabase, PostgreSQL and Modular Monolith are recorded as approved planning baseline.
+- [~] GitHub Pages was previously selected as initial static frontend host, but current GitHub policy conflicts with hosting a commercial SaaS/online business. Production hosting is blocked pending an owner-approved compatible alternative.
+- [x] Multi-tenant membership and separate workspace role scope are documented.
+- [x] 49 schema dictionary tables have a table-level logical crosswalk.
+- [~] Physical scope registry constraints and same-scope composite FKs require final DDL review.
+- [~] File parent and integration owner references require referentially safe physical designs.
+- [x] No production SQL or deployed RLS is claimed.
 
 ## Security and operations
-- [ ] Confirm secrets are never embedded in frontend code or committed to the repository.
-- [ ] Confirm deny-by-default authorization and server-side permission enforcement.
-- [ ] Confirm invitation, account recovery, session revocation and membership removal flows are documented.
-- [ ] Confirm incident response, audit logging, backup and data export planning are represented.
-- [ ] Verify provider backup, restore, log-retention and plan capabilities before selecting implementation details.
+- [x] Deny-by-default and server/database authorization principles are documented.
+- [x] Founder-business Owner/staff, platform roles and tenant actors are distinguished.
+- [~] Exact role × atomic permission assignments still require a fully reviewed grant matrix.
+- [~] RLS, Storage policies and authorization helpers are not implemented or tested.
+- [x] Incident response, audit, export, backup and recovery planning are represented.
+- [~] Supabase public plan documentation reviewed; actual project plan/settings are not verified.
+- [~] Legal/privacy obligations and retention periods remain pre-production review gates.
+- [~] RPO/RTO and restore test remain unapproved/unverified.
 
 ## Quality and delivery
-- [ ] Confirm feature statuses are evidence-based.
-- [ ] Define test cases for tenant isolation, role boundaries and cross-workspace denial.
-- [ ] Define responsive/mobile, accessibility, Hindi/English and regression test expectations.
-- [ ] Confirm root-only delivery packaging and verify every delivered archive before upload.
-- [ ] Confirm deployment and rollback procedures without promising unlimited free infrastructure.
+- [x] Feature status rules are evidence-based.
+- [x] Positive and negative tenant-isolation test expectations are documented.
+- [x] Responsive, accessibility, Hindi/English and regression expectations are documented.
+- [x] Root-only delivery packaging rule is documented.
+- [~] No application source, SQL migrations, test suite or deployment workflow is present in the inspected root inventory.
+- [~] Actual build, deployment, rollback and restore tests cannot be performed until implementation and provider setup exist.
 
 ## Phase 0 exit gate
-Phase 0 may be marked **Approved/Closed** only after the checklist is reviewed against the actual repository and all blocking contradictions are resolved or explicitly recorded as pending. This checklist does not authorize Phase 1 implementation.
+The documentation baseline is consolidated, but Phase 0 cannot be truthfully marked Closed while the production hosting policy conflict, technical schema decisions, exact permission assignment, external provider/legal checks and formal Owner review remain open. Some items are intentionally implementation/pre-production gates, not missing documentation.
+
+**Phase 1 remains unauthorized until the Owner explicitly approves it.**
