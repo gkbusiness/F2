@@ -6,8 +6,8 @@
 
 | ID | Verification item | Required evidence | Current status |
 |---|---|---|---|
-| VERIFY-001 | Repository root inventory | GitHub root Contents listing | **Verified:** 27 Markdown files on review branch |
-| VERIFY-002 | README references | Each linked root filename exists | **Verified:** current index reviewed; future updates must keep it synchronized |
+| VERIFY-001 | Repository root inventory | GitHub root Contents listing | **Verified:** 33 Markdown files on review branch |
+| VERIFY-002 | README references | Each linked root filename exists | **Verified:** 32 Markdown links checked against the 33-file root listing; no missing links |
 | VERIFY-003 | Supabase backup/restore limits | Official docs + actual project plan/settings | **Partially verified:** public docs reviewed; project settings unavailable |
 | VERIFY-004 | Supabase RLS enforcement | Deployed policies + positive/negative isolation tests | **Not implemented** |
 | VERIFY-005 | GitHub Pages deployment/eligibility | Policy review + actual deployment | **Blocked:** official policy excludes free hosting for commercial SaaS/online business; no app deployment exists |
@@ -16,10 +16,10 @@
 | VERIFY-008 | Recovery objectives | Owner-approved RPO/RTO supported by tested capability/cost | **Pending** |
 | VERIFY-009 | Third-party providers | Security, permissions, pricing, terms and data-flow review | **Pending:** no payment/email/AI provider selected |
 | VERIFY-010 | Accessibility/localization | Hindi/English, keyboard/touch, contrast and assistive-technology tests | **Not implemented** |
-| VERIFY-011 | Physical database integrity | Reviewed PostgreSQL DDL, CHECK/UNIQUE/FK/index matrix | **Design blocker:** logical model only |
+| VERIFY-011 | Physical database integrity | Reviewed PostgreSQL DDL, CHECK/UNIQUE/FK/index matrix | **Partially addressed:** constrained scope-registry proposal added; final PostgreSQL technical review/DDL still pending |
 | VERIFY-012 | File ownership model | Typed parent FK/registry and Storage policy | **Design blocker** |
 | VERIFY-013 | Integration ownership model | Constrained owner relation and secret lifecycle | **Design blocker** |
-| VERIFY-014 | Role-to-atomic-permission map | Reviewed role × key × scope × approval matrix | **Partial:** family baseline exists; exact grant matrix incomplete |
+| VERIFY-014 | Role-to-atomic-permission map | Reviewed role × key × scope × approval matrix | **Partial:** role × atomic-key proposal exists; conditional grants and separation-of-duties require owner/technical review |
 | VERIFY-015 | Requirements traceability | Requirement-level acceptance criteria, owners, dependencies and evidence | **Partial:** global/module coverage map added; detailed child decomposition remains |
 | VERIFY-016 | Deployment and rollback | Successful non-production deployment and rollback rehearsal | **Not implemented** |
 | VERIFY-017 | Data export/deletion | Implemented tenant-scoped workflows and tests | **Not implemented** |
