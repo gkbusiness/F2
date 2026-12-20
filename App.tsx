@@ -139,7 +139,7 @@ export default function App() {
         </nav>
         <div className="top-actions">
           <button className="language-button" onClick={() => setLocale(locale === "en" ? "hi" : "en")} aria-label={t.languageButton}>
-            <span className="language-dot" /> {t.language}
+            <span className="language-dot" aria-hidden="true" /> {t.language}
           </button>
           <a className="header-link" href="#platform">{t.discover} <span aria-hidden="true">↗</span></a>
         </div>
@@ -148,7 +148,7 @@ export default function App() {
       <main id="main" tabIndex={-1}>
         <section className="hero" id="top">
           <div className="hero-copy">
-            <div className="eyebrow"><span className="eyebrow-line" />{t.eyebrow}</div>
+            <div className="eyebrow"><span className="eyebrow-line" aria-hidden="true" />{t.eyebrow}</div>
             <h1>{t.title}<br /><span>{t.titleAccent}</span></h1>
             <p className="hero-intro">{t.intro}</p>
             <div className="hero-actions">
@@ -161,11 +161,11 @@ export default function App() {
             <div className="visual-orbit orbit-one" />
             <div className="visual-orbit orbit-two" />
             <div className="visual-center"><span className="visual-logo" aria-hidden="true">B</span><span>BusinessOS</span><small>{t.visualCenterLabel}</small></div>
-            <div className="visual-node node-top"><span>◫</span><small>{t.visualCustomers}</small></div>
-            <div className="visual-node node-right"><span>⌘</span><small>{t.visualOperations}</small></div>
-            <div className="visual-node node-bottom"><span>✳</span><small>{t.visualDigital}</small></div>
-            <div className="visual-node node-left"><span>↗</span><small>{t.visualGrowth}</small></div>
-            <div className="visual-caption"><span className="live-dot" /> {t.visualCaption}</div>
+            <div className="visual-node node-top"><span aria-hidden="true">◫</span><small>{t.visualCustomers}</small></div>
+            <div className="visual-node node-right"><span aria-hidden="true">⌘</span><small>{t.visualOperations}</small></div>
+            <div className="visual-node node-bottom"><span aria-hidden="true">✳</span><small>{t.visualDigital}</small></div>
+            <div className="visual-node node-left"><span aria-hidden="true">↗</span><small>{t.visualGrowth}</small></div>
+            <div className="visual-caption"><span className="live-dot" aria-hidden="true" /> {t.visualCaption}</div>
           </div>
         </section>
 
@@ -177,7 +177,7 @@ export default function App() {
           <div className="feature-grid">
             {t.features.map((feature, index) => (
               <article className="feature-card" key={feature.title}>
-                <div className="feature-top"><span className="feature-icon">{feature.icon}</span><span className="feature-index">0{index + 1}</span></div>
+                <div className="feature-top"><span className="feature-icon" aria-hidden="true">{feature.icon}</span><span className="feature-index">0{index + 1}</span></div>
                 <h3>{feature.title}</h3>
                 <p>{feature.body}</p>
                 <span className="card-rule" />
@@ -205,7 +205,7 @@ export default function App() {
                 <div className="workspace-lines"><i /><i /><i /></div>
               </article>
             </div>
-            <div className="boundary-note"><span>◇</span>{t.boundary}</div>
+            <div className="boundary-note"><span aria-hidden="true">◇</span>{t.boundary}</div>
           </div>
         </section>
 
@@ -231,9 +231,9 @@ export default function App() {
       </footer>
 
       <nav className="mobile-nav" aria-label={t.mobileNavAria}>
-        <a href="#platform"><span>◫</span>{t.nav[0]}</a>
-        <a href="#workspaces"><span>▦</span>{t.nav[1]}</a>
-        <a href="#principles"><span>✳</span>{t.nav[2]}</a>
+        <a href="#platform"><span aria-hidden="true">◫</span>{t.nav[0]}</a>
+        <a href="#workspaces"><span aria-hidden="true">▦</span>{t.nav[1]}</a>
+        <a href="#principles"><span aria-hidden="true">✳</span>{t.nav[2]}</a>
       </nav>
     </div>
   );
