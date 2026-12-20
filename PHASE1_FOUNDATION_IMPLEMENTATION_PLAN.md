@@ -32,6 +32,7 @@ The root-only delivery constraint is preserved; source files are intentionally p
 | `tsconfig.json` | Strict TypeScript compiler settings |
 | `.gitignore` | Local dependencies, build output and environment files |
 | `verify-foundation.mjs` | Dependency-free source checks for translation parity, anchors, IDs, accessibility hooks and metadata |
+| `netlify.toml` | Netlify Free static build target, publish directory and baseline security headers |
 
 ## 3. Local verification commands
 
@@ -66,12 +67,14 @@ External font requests were removed; the page uses system font fallbacks. The la
 - [x] Illustration labels, navigation landmarks and workspace labels localized for Hindi/English.
 - [x] Page metadata, social preview metadata and lightweight SVG favicon added.
 - [x] Dependency-free source verification script and `verify:source` npm command added.
+- [x] Netlify Free selected as static frontend target; root-level build and security-header config added.
 - [ ] npm dependency installation completed.
 - [ ] TypeScript check passed.
 - [ ] Production build passed.
 - [ ] Browser refresh, keyboard and responsive viewport tests passed.
 - [ ] Android device/browser verification passed.
-- [ ] Hosting provider policy and intended use approved; no provider selected yet.
+- [x] Static frontend hosting target selected: Netlify Free; official docs reviewed for commercial use and hard monthly credit cap.
+- [ ] Account eligibility and any required adult/guardian account ownership confirmed; Git connection authorized.
 - [ ] Preview/production deployment and direct-refresh behavior verified after build and provider approval.
 
 ## 6. Next implementation sequence
