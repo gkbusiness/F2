@@ -32,11 +32,11 @@
 
 ## Phase transition
 
-Phase 0 is closed for the planning/documentation baseline by Owner instruction dated 20 December 2026. This does not close external/provider/legal or implementation evidence gates listed above. Phase 1 has started on the separate `phase1-foundation` branch. See `PHASE0_FINAL_CLOSEOUT_DECISION.md` and `PHASE1_FOUNDATION_IMPLEMENTATION_PLAN.md`.
+Phase 0 is closed for the planning/documentation baseline by Owner instruction dated 20 December 2026. This does not close external/provider/legal or implementation evidence gates listed above. Phase 1 is being developed on `phase1-foundation-mainline`, based directly on `main`. Phase 0 PR #1 is merged; Phase 1 PR #3 is open and ready for review, not merged. See `PHASE0_FINAL_CLOSEOUT_DECISION.md` and `PHASE1_FOUNDATION_IMPLEMENTATION_PLAN.md`.
 
 ## Notes
 - “Verified” applies only to the evidence stated; it does not imply application functionality.
 - Supabase Free does not include automatic database backups; manual export is required if remaining on Free. Storage objects need a separate recovery plan.
-- GitHub Pages production hosting for the intended commercial SaaS is blocked pending a compliant alternative decision. Cloudflare Pages has been researched as a candidate only; its free-service terms restrict card-data processing/collection on the hosted Internet Property, and it has not been selected. Netlify Free is another candidate: its official materials state commercial use is allowed, but it has a 300-credit monthly hard cap and no auto-recharge. Account eligibility and current terms must be checked before any account is used.
+- GitHub Pages production hosting for the intended commercial SaaS is blocked by its free-hosting policy. Netlify Free is selected for the Phase 1 static frontend only; its official materials state commercial use is allowed, but it has a 300-credit monthly hard cap and no auto-recharge. Cloudflare Pages is not selected. Account eligibility and current terms must be checked before any account is used.
 - No paid service or legal commitment is approved. Netlify Free is selected as the target for the Phase 1 static frontend only; actual account connection and deployment remain pending.
 - Do not add real customer data until access controls, privacy and recovery safeguards are implemented and tested.
