@@ -1,11 +1,17 @@
-# BusinessOS — Phase 0 Product Foundation
+# BusinessOS — Product Repository
 
 **Product:** BusinessOS  
-**Phase:** 0 — Product Architecture, Requirements & Governance  
+**Current phase:** Phase 1 — Foundation  
 **Baseline date:** 20 December 2026  
-**Current status:** Consolidated documentation baseline; Phase 0 remains OPEN pending technical/provider evidence and Owner closeout review.
+**Current status:** Phase 0 planning baseline closed with carry-forward gates; Phase 1 foundation is In Development.
 
 BusinessOS is an integrated business operating system and digital business platform. India is the initial market, with Hindi and English as primary languages. The founder-operated digital-services business and customer-operated workspaces are separate operating contexts with separate permissions and data boundaries.
+
+## Current status and quick links
+- [Phase 0 final closeout decision](PHASE0_FINAL_CLOSEOUT_DECISION.md)
+- [Phase 1 foundation implementation plan](PHASE1_FOUNDATION_IMPLEMENTATION_PLAN.md)
+- [Phase 1 source: App.tsx](App.tsx)
+- [Phase 1 styles: styles.css](styles.css)
 
 ## Current readiness
 - [Master Phase 0 readiness report](BUSINESSOS_PHASE0_MASTER_READINESS_REPORT.md)
@@ -15,13 +21,19 @@ BusinessOS is an integrated business operating system and digital business platf
 - [Open verification register](PHASE0_OPEN_VERIFICATION_REGISTER.md)
 - [Phase 0 closeout checklist](PHASE0_CLOSEOUT_CHECKLIST.md)
 
-## Approved technology baseline (planning)
+## Approved technology baseline
 - Frontend: React + TypeScript + Vite
 - Backend: Supabase
 - Database: PostgreSQL
 - Architecture: Modular Monolith
 
 **Hosting caveat:** GitHub Pages was previously selected as the initial static frontend host, but GitHub's published policy excludes free hosting for commercial SaaS/online-business use. Production hosting is blocked pending a compliant alternative and explicit Owner decision. Do not deploy the commercial BusinessOS SaaS frontend to GitHub Pages on the basis of the earlier planning note.
+
+## Phase 1 foundation files
+- `package.json`, `index.html`, `main.tsx`, `App.tsx`, `styles.css`, `vite.config.ts`, `tsconfig.json`, `.gitignore`.
+- Root-only source layout is intentional; do not create a nested `src/` folder without an explicit requirements change.
+- Local setup: `npm install`, then `npm run typecheck`, `npm run build`, `npm run dev`.
+- Build and browser tests are not yet evidenced. No backend, authentication, live forms or production deployment is included.
 
 ## Product and delivery
 - [Product architecture](PRODUCT_ARCHITECTURE.md)
