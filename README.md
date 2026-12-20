@@ -28,10 +28,10 @@ BusinessOS is an integrated business operating system and digital business platf
 - Database: PostgreSQL
 - Architecture: Modular Monolith
 
-**Hosting caveat:** GitHub Pages was previously selected as the initial static frontend host, but GitHub's published policy excludes free hosting for commercial SaaS/online-business use. Production hosting is blocked pending a compliant alternative and explicit Owner decision. Do not deploy the commercial BusinessOS SaaS frontend to GitHub Pages on the basis of the earlier planning note.
+**Hosting decision:** GitHub Pages is not suitable for the intended commercial SaaS frontend under its published free-hosting policy. Netlify Free is selected as the target for the Phase 1 static public frontend only; the plan permits commercial use but has a 300-credit monthly hard cap and may pause projects at the limit. `netlify.toml` contains the Vite build/output and baseline security headers. No Netlify account is connected and no deployment has occurred. Account eligibility and any required adult/guardian account ownership must be confirmed before connection. Keep paid upgrades disabled. Supabase remains the planned backend.
 
 ## Phase 1 foundation files
-- `package.json`, `index.html`, `main.tsx`, `App.tsx`, `styles.css`, `vite.config.ts`, `tsconfig.json`, `.gitignore`.
+- `package.json`, `index.html`, `main.tsx`, `App.tsx`, `styles.css`, `vite.config.ts`, `tsconfig.json`, `.gitignore`, `verify-foundation.mjs`, `netlify.toml`.
 - Root-only source layout is intentional; do not create a nested `src/` folder without an explicit requirements change.
 - Source-only checks (no package install needed): `node verify-foundation.mjs` or `npm run verify:source`.
 - Local setup: `npm install`, then `npm run typecheck`, `npm run build`, `npm run dev`.
