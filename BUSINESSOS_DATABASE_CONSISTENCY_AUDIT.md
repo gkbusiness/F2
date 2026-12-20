@@ -1,3 +1,5 @@
+> **Historical planning artifact — status consolidated.** This document is retained for decision history. Its older branch/status statements and checklists are not the current source of truth. Consult [BUSINESSOS_PHASE0_DATABASE_AUTHORIZATION_DEEP_AUDIT.md](BUSINESSOS_PHASE0_DATABASE_AUTHORIZATION_DEEP_AUDIT.md) and [the current Phase 0 readiness report](BUSINESSOS_PHASE0_MASTER_READINESS_REPORT.md) for the latest verified position. Do not treat this older document as evidence that Phase 0 is closed or implementation is complete.
+
 # BusinessOS — Database & Authorization Consistency Audit
 
 **Date:** 20 December 2026  

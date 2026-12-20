@@ -60,3 +60,16 @@ Phase 0 remains **OPEN** until:
 7. Owner explicitly approves Phase 1 after reviewing the closeout evidence.
 
 **This register does not claim that Phase 0 is complete or authorize production deployment.**
+
+
+## Post-register compatibility finding — hosting baseline
+
+The earlier DEC-005 stack record names GitHub Pages as the initial static frontend host. A review of GitHub's current published Pages limits found that Pages is not intended or allowed as free hosting for an online business, e-commerce site or commercial SaaS. BusinessOS's intended commercial SaaS use creates a material policy conflict.
+
+- The approved frontend/backend/database/architecture choices remain unchanged.
+- GitHub Pages production hosting is **blocked pending a compliant hosting decision**.
+- No alternative host is selected or paid for by this note.
+- The Owner must explicitly approve a compliant alternative before production deployment.
+- See `BUSINESSOS_PROVIDER_AND_HOSTING_COMPATIBILITY_REVIEW.md`.
+
+This is a newly identified compatibility blocker, not a silent rewrite of DEC-005. The original decision history is preserved.

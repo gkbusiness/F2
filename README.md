@@ -3,61 +3,71 @@
 **Product:** BusinessOS  
 **Phase:** 0 — Product Architecture, Requirements & Governance  
 **Baseline date:** 20 December 2026  
-**Current status:** Planning baseline and decision register updated; closeout verification remains in progress.
+**Current status:** Consolidated documentation baseline; Phase 0 remains OPEN pending technical/provider evidence and Owner closeout review.
 
 BusinessOS is an integrated business operating system and digital business platform. India is the initial market, with Hindi and English as primary languages. The founder-operated digital-services business and customer-operated workspaces are separate operating contexts with separate permissions and data boundaries.
 
-## Approved technology baseline
+## Current readiness
+- [Master Phase 0 readiness report](BUSINESSOS_PHASE0_MASTER_READINESS_REPORT.md)
+- [Root repository inventory](BUSINESSOS_PHASE0_ROOT_INVENTORY.md)
+- [Requirements traceability matrix](BUSINESSOS_REQUIREMENTS_TRACEABILITY_MATRIX.md)
+- [Provider and hosting compatibility review](BUSINESSOS_PROVIDER_AND_HOSTING_COMPATIBILITY_REVIEW.md)
+- [Open verification register](PHASE0_OPEN_VERIFICATION_REGISTER.md)
+- [Phase 0 closeout checklist](PHASE0_CLOSEOUT_CHECKLIST.md)
 
+## Approved technology baseline (planning)
 - Frontend: React + TypeScript + Vite
 - Backend: Supabase
 - Database: PostgreSQL
-- Initial static frontend hosting: GitHub Pages
 - Architecture: Modular Monolith
 
-GitHub Pages serves the static frontend only; it is not the backend or database host. Provider capabilities, deployment behavior and costs must be verified before implementation.
+**Hosting caveat:** GitHub Pages was previously selected as the initial static frontend host, but GitHub's published policy excludes free hosting for commercial SaaS/online-business use. Production hosting is blocked pending a compliant alternative and explicit Owner decision. Do not deploy the commercial BusinessOS SaaS frontend to GitHub Pages on the basis of the earlier planning note.
 
-## Phase 0 documents
+## Product and delivery
+- [Product architecture](PRODUCT_ARCHITECTURE.md)
+- [Requirements Vault](REQUIREMENTS_VAULT.md)
+- [Design and motion system](DESIGN_MOTION_SYSTEM.md)
+- [Root-only delivery and deployment strategy](DELIVERY_DEPLOYMENT_STRATEGY.md)
+- [Implementation roadmap](IMPLEMENTATION_ROADMAP.md)
 
-### Product and delivery
-- `PRODUCT_ARCHITECTURE.md`
-- `REQUIREMENTS_VAULT.md`
-- `DESIGN_MOTION_SYSTEM.md`
-- `DELIVERY_DEPLOYMENT_STRATEGY.md`
-- `IMPLEMENTATION_ROADMAP.md`
+## Security and data
+- [Data security architecture](DATA_SECURITY_ARCHITECTURE.md)
+- [Database blueprint](BUSINESSOS_DATABASE_BLUEPRINT.md)
+- [Logical ERD](BUSINESSOS_DATABASE_ERD.md)
+- [49-table schema dictionary](BUSINESSOS_DATABASE_SCHEMA_DICTIONARY.md)
+- [Atomic permission catalogue](BUSINESSOS_PERMISSION_MATRIX.md)
+- [Actor-level RLS policy matrix](BUSINESSOS_RLS_POLICY_MATRIX.md)
+- [Grouped ERD/schema crosswalk](BUSINESSOS_ERD_SCHEMA_CROSSWALK.md)
+- [49-table crosswalk](BUSINESSOS_TABLE_LEVEL_CROSSWALK.md)
+- [Table-level RLS design baseline](BUSINESSOS_TABLE_LEVEL_RLS_DESIGN.md)
+- [13-role permission-family baseline](BUSINESSOS_ROLE_PERMISSION_ASSIGNMENT_BASELINE.md)
+- [Role × atomic permission assignment matrix](BUSINESSOS_ROLE_ATOMIC_PERMISSION_MATRIX.md)
+- [Physical schema strategy and constraints](BUSINESSOS_PHYSICAL_SCHEMA_DECISION.md)
+- [Database and authorization deep audit](BUSINESSOS_PHASE0_DATABASE_AUTHORIZATION_DEEP_AUDIT.md)
+- [Data lifecycle, backup and migration plan](BUSINESSOS_DATA_LIFECYCLE_AND_MIGRATION_PLAN.md)
 
-### Security and data
-- `DATA_SECURITY_ARCHITECTURE.md`
-- `BUSINESSOS_DATABASE_BLUEPRINT.md`
-- `BUSINESSOS_PERMISSION_MATRIX.md`
-- `BUSINESSOS_DATABASE_ERD.md`
-- `BUSINESSOS_DATABASE_SCHEMA_DICTIONARY.md`
-- `BUSINESSOS_RLS_POLICY_MATRIX.md`
-- `BUSINESSOS_DATA_LIFECYCLE_AND_MIGRATION_PLAN.md`
-
-### Governance and closeout
-- `PHASE0_DECISION_REGISTER.md`
-- `PHASE0_DECISION_REGISTER_UPDATE.md`
-- `PHASE0_CLOSEOUT_CHECKLIST.md`
-- `PHASE0_OPEN_VERIFICATION_REGISTER.md`
-- `PHASE0_AUDIT_FINDINGS.md`
+## Governance and decision history
+- [Decision Register DEC-001–DEC-024](PHASE0_DECISION_REGISTER.md)
+- [Decision Register update](PHASE0_DECISION_REGISTER_UPDATE.md)
+- [Document alignment audit](BUSINESSOS_PHASE0_DOCUMENT_ALIGNMENT_AUDIT.md)
+- [Historical audit findings](PHASE0_AUDIT_FINDINGS.md)
+- [Historical database consistency audit](BUSINESSOS_DATABASE_CONSISTENCY_AUDIT.md)
+- [Historical correction addendum](BUSINESSOS_DATABASE_DESIGN_CORRECTION_ADDENDUM.md)
+- [Historical correction specification v3](BUSINESSOS_DATABASE_DOCUMENT_CORRECTIONS_v3.md)
 
 ## Non-negotiable rules
-
 1. Product name remains exactly **BusinessOS**.
 2. Absolutely no sidebar on desktop or mobile.
 3. Founder business and customer workspaces remain separate.
 4. Enforce role permissions and tenant isolation server-side and in database policies.
 5. Free/open-source-first. No paid services, APIs, subscriptions or spending without explicit approval.
 6. No fake functionality, metrics, testimonials, prices, achievements or success claims.
-7. The Experience Center target of 25,000+ curated combinations is a future target, not a current achievement.
+7. Experience Center target of 25,000+ curated combinations is a future target, not a current achievement.
 8. Preserve working functionality if an existing application codebase is later supplied.
 9. Root-only delivery packaging remains required; do not silently weaken security or platform requirements to satisfy it.
 
 ## Truthfulness and implementation status
-
 These documents are planning artifacts. They do not mean an application, authentication, database, RLS policies, backups, payments, AI, notifications, uploads or deployment have been implemented or tested. Feature statuses must follow the Requirements Vault and require evidence.
 
 ## Phase 0 exit gate
-
-Phase 0 is not closed until the closeout checklist is reviewed, contradictory document headers/statuses are reconciled, requirements and dependencies are reviewed, and open verification items are recorded. Phase 1 requires a separate explicit Owner go-ahead.
+Phase 0 remains OPEN until the Owner reviews the master readiness report, confirms remaining decisions and explicitly accepts closeout. Phase 1 requires a separate explicit Owner go-ahead.
