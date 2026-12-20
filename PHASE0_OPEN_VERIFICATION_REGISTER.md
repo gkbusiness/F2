@@ -25,8 +25,13 @@
 | VERIFY-017 | Data export/deletion | Implemented tenant-scoped workflows and tests | **Not implemented** |
 | VERIFY-018 | Storage backup/restore | File-object backup process and restore test | **Not implemented** |
 | VERIFY-019 | Draft PR review | Owner review and merge decision | **Open:** draft PR #1, not merged |
-| VERIFY-020 | Phase 0 formal closeout | Owner review of master readiness report and explicit acceptance | **Pending:** user authorized completion work; final evidence-pack acceptance is still distinct |
-| VERIFY-021 | Alternative static frontend host | Current terms, free-tier limits, payment-flow boundary and owner decision | **Partially researched:** Cloudflare Pages candidate documented; not selected, connected or deployed |
+| VERIFY-020 | Phase 0 planning closeout | Owner instruction and accepted carry-forward register | **Closed for planning baseline:** Owner instructed final closeout and Phase 1 start; unresolved evidence remains separately tracked |
+| VERIFY-021 | Alternative static frontend host | Current terms, free-tier limits, payment-flow boundary and owner decision | **Carry-forward gate:** Cloudflare Pages candidate only; not selected, connected or deployed |
+| VERIFY-022 | Phase 1 foundation build | npm install, typecheck, production build and browser verification | **In Development:** source committed; runtime verification pending |
+
+## Phase transition
+
+Phase 0 is closed for the planning/documentation baseline by Owner instruction dated 20 December 2026. This does not close external/provider/legal or implementation evidence gates listed above. Phase 1 has started on the separate `phase1-foundation` branch. See `PHASE0_FINAL_CLOSEOUT_DECISION.md` and `PHASE1_FOUNDATION_IMPLEMENTATION_PLAN.md`.
 
 ## Notes
 - “Verified” applies only to the evidence stated; it does not imply application functionality.
