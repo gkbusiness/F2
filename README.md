@@ -14,6 +14,14 @@ BusinessOS is an integrated business operating system and digital business platf
 - [Phase 1 source: App.tsx](App.tsx)
 - [Phase 1 styles: styles.css](styles.css)
 
+## Open the website preview
+
+The current Phase 1 public-site source can be opened in a browser-based development preview through StackBlitz. This imports the `phase1-foundation-mainline` branch and starts the Vite `dev` script; it is a temporary preview environment, not a production deployment or permanent public website.
+
+- [Open BusinessOS browser preview](https://stackblitz.com/github/gkbusiness/F2/tree/phase1-foundation-mainline?startScript=dev)
+
+StackBlitz may need time to import the public repository and install npm dependencies. Runtime success has not yet been independently verified.
+
 ## Current readiness
 - [Master Phase 0 readiness report](BUSINESSOS_PHASE0_MASTER_READINESS_REPORT.md)
 - [Root repository inventory](BUSINESSOS_PHASE0_ROOT_INVENTORY.md)
