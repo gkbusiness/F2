@@ -2,7 +2,7 @@
 
 **Decision date:** 20 December 2026  
 **Reviewed baseline:** `phase0-documentation-alignment`  
-**Phase 1 branch:** `phase1-foundation`  
+**Phase 1 branch:** `phase1-foundation-mainline`  
 **Status:** **CLOSED for planning/documentation baseline; carry-forward gates remain active.**
 
 Legend: [x] documented or repository-verified; [~] explicitly carried forward and remains a gate; [ ] not implemented/evidenced.
@@ -32,21 +32,23 @@ Legend: [x] documented or repository-verified; [~] explicitly carried forward an
 - [~] RLS, Storage policies and authorization helpers are not implemented or tested.
 - [x] Incident response, audit, export, backup and recovery planning documented.
 - [~] Actual Supabase plan/settings, legal/privacy obligations, retention periods, RPO/RTO and restore evidence remain pending.
-- [~] Production host is not selected. GitHub Pages is not approved for commercial SaaS production; Cloudflare Pages is only a candidate.
+- [~] Netlify Free is selected for the Phase 1 static frontend only; account eligibility/guardian ownership, connection, deployment and rollback evidence remain pending. GitHub Pages is not approved for commercial SaaS production.
 - [~] Deployment/rollback rehearsal remains pending until a compliant host and build exist.
 
 ## Repository and documentation
 - [x] Phase 0 review branch root inventory: 33 Markdown files.
-- [x] README Markdown links checked against the 33-file root listing; no missing targets.
+- [x] Current Phase 1 mainline branch root inventory: 46 files, all at root; no nested paths.
+- [x] Current README's 37 relative links checked against the root listing; no missing targets.
 - [x] Historical audit documents retained and labelled as historical where superseded.
 - [x] Master readiness report, verification register, closeout decision and Phase 1 carry-forward plan linked.
-- [x] Phase 1 work isolated to `phase1-foundation`; no change to `main` is claimed.
+- [x] Phase 0 documentation PR #1 merged into `main`.
+- [x] Phase 1 implementation remains isolated on `phase1-foundation-mainline`; it is not merged into `main`.
 
 ## Owner closeout decision
 The Owner explicitly instructed final Phase 0 closeout and Phase 1 start on 20 December 2026. Accordingly, Phase 0 is closed **for its planning/documentation deliverables**, with the above unresolved items accepted as carry-forward gates. They are not marked complete and must block affected higher-risk modules and production release until evidence is supplied.
 
 See `PHASE0_FINAL_CLOSEOUT_DECISION.md` and `PHASE0_OPEN_VERIFICATION_REGISTER.md`.
 
-**Phase 1:** In Development.  
+**Phase 1:** In Development; PR #3 is open and ready for review.  
 **Production readiness:** Not achieved.  
 **No application feature is marked Functional, Tested, Approved or Released solely by this closeout.**
