@@ -45,6 +45,8 @@ const content = {
     desktopNavAria: "Main navigation",
     mobileNavAria: "Mobile navigation",
     visualAria: "Abstract illustration of connected business workspaces",
+    visualCenterLabel: "CONNECTED WORKSPACE",
+    workspaceEyebrow: "ONE PLATFORM, DISTINCT SPACES",
     visualCustomers: "Customers",
     visualOperations: "Operations",
     visualDigital: "Digital",
@@ -98,6 +100,8 @@ const content = {
     desktopNavAria: "मुख्य नेविगेशन",
     mobileNavAria: "मोबाइल नेविगेशन",
     visualAria: "जुड़े हुए बिज़नेस वर्कस्पेस का अमूर्त चित्र",
+    visualCenterLabel: "जुड़ा हुआ वर्कस्पेस",
+    workspaceEyebrow: "एक प्लेटफ़ॉर्म, अलग-अलग वर्कस्पेस",
     visualCustomers: "ग्राहक",
     visualOperations: "संचालन",
     visualDigital: "डिजिटल",
@@ -141,7 +145,7 @@ export default function App() {
         </div>
       </header>
 
-      <main id="main">
+      <main id="main" tabIndex={-1}>
         <section className="hero" id="top">
           <div className="hero-copy">
             <div className="eyebrow"><span className="eyebrow-line" />{t.eyebrow}</div>
@@ -151,12 +155,12 @@ export default function App() {
               <a className="button button-primary" href="#platform">{t.primary}<span aria-hidden="true">↗</span></a>
               <a className="text-link" href="#workspaces">{t.secondary}<span aria-hidden="true">↓</span></a>
             </div>
-            <div className="hero-note"><span className="note-check">✓</span>{t.note}</div>
+            <div className="hero-note"><span className="note-check" aria-hidden="true">✓</span>{t.note}</div>
           </div>
           <div className="hero-visual" aria-label={t.visualAria} role="img">
             <div className="visual-orbit orbit-one" />
             <div className="visual-orbit orbit-two" />
-            <div className="visual-center"><span className="visual-logo">B</span><span>BusinessOS</span><small>CONNECTED WORKSPACE</small></div>
+            <div className="visual-center"><span className="visual-logo" aria-hidden="true">B</span><span>BusinessOS</span><small>{t.visualCenterLabel}</small></div>
             <div className="visual-node node-top"><span>◫</span><small>{t.visualCustomers}</small></div>
             <div className="visual-node node-right"><span>⌘</span><small>{t.visualOperations}</small></div>
             <div className="visual-node node-bottom"><span>✳</span><small>{t.visualDigital}</small></div>
@@ -185,18 +189,18 @@ export default function App() {
         <section className="workspace-section" id="workspaces">
           <div className="section-wrap workspace-inner">
             <div className="workspace-heading">
-              <div className="eyebrow eyebrow-light">ONE PLATFORM, DISTINCT SPACES</div>
+              <div className="eyebrow eyebrow-light">{t.workspaceEyebrow}</div>
               <h2>{t.workTitle}</h2>
               <p>{t.workIntro}</p>
             </div>
             <div className="workspace-cards">
               <article className="workspace-card founder-card">
-                <div className="workspace-card-top"><span className="workspace-symbol">⌂</span><span className="workspace-tag">{t.ownerTag}</span></div>
+                <div className="workspace-card-top"><span className="workspace-symbol" aria-hidden="true">⌂</span><span className="workspace-tag">{t.ownerTag}</span></div>
                 <h3>{t.founder}</h3><p>{t.founderBody}</p>
                 <div className="workspace-lines"><i /><i /><i /></div>
               </article>
               <article className="workspace-card customer-card">
-                <div className="workspace-card-top"><span className="workspace-symbol">▦</span><span className="workspace-tag">{t.customerTag}</span></div>
+                <div className="workspace-card-top"><span className="workspace-symbol" aria-hidden="true">▦</span><span className="workspace-tag">{t.customerTag}</span></div>
                 <h3>{t.customer}</h3><p>{t.customerBody}</p>
                 <div className="workspace-lines"><i /><i /><i /></div>
               </article>
@@ -210,7 +214,7 @@ export default function App() {
           <div className="principle-list">
             {t.principles.map(([title, body], index) => (
               <article className="principle-row" key={title}>
-                <span className="principle-number">0{index + 1}</span><h3>{title}</h3><p>{body}</p><span className="principle-arrow">↗</span>
+                <span className="principle-number">0{index + 1}</span><h3>{title}</h3><p>{body}</p><span className="principle-arrow" aria-hidden="true">↗</span>
               </article>
             ))}
           </div>
@@ -219,7 +223,7 @@ export default function App() {
 
       <footer className="footer">
         <div className="footer-main">
-          <a className="brand footer-brand" href="#top"><span className="brand-mark">B</span><span>Business<span className="brand-light">OS</span></span></a>
+          <a className="brand footer-brand" href="#top"><span className="brand-mark" aria-hidden="true">B</span><span>Business<span className="brand-light">OS</span></span></a>
           <p>{t.footerLine}</p>
           <a className="back-top" href="#top">{t.backTop} ↑</a>
         </div>
